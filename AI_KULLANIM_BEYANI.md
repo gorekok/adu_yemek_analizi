@@ -21,3 +21,13 @@ Tarih: 04.11.2026  Araç: Gemini
 Amaç: K-Means besin dengesi kümeleme analizi yapma, sonuçları görselleştirme ve TensorFlow/Keras ile CNN model mimarisi kurma.
 İlgili dosya / bölüm: src/analysis/kumeleme_analizi.py, src/analysis/kume_gorsellestir.py, src/model/cnn_model.py ve outputs/
 Çıktıyı nasıl doğruladım: Kodları VS Code terminalinde çalıştırarak kümeleme CSV çıktısını, dağılım grafiğini ve CNN model katmanlarının başarıyla derlenip outputs klasörüne kaydedildiğini bizzat teyit ettim.
+
+Tarih: 05.11.2026  Araç: Gemini
+Amaç: Danışman hoca geri bildirimi doğrultusunda CNN/görüntü işleme adımının projeden çıkarılması ve kapsamın saf menü veri analitiği ile istatistiksel raporlamaya daraltılması.
+İlgili dosya / bölüm: Proje kapsam revizyonu ve model temizliği.
+Çıktıyı nasıl doğruladım: Gereksiz derin öğrenme kodları projeden temizlendi, yol haritası analitik odaklı olarak güncellendi.
+
+Tarih: 13.11.2026  Araç: Gemini
+Amaç: ADÜ yemek listesi HTML yapısına uygun veri kazıma mantığının güncellenmesi, Dash ve Bootstrap (DBC) kullanılarak modern, sekmeli veri analitiği panosunun (dashboard) tasarlanması ve birliktelik kuralları tablosunun kullanıcı dostu formata dönüştürülmesi.
+İlgili dosya / bölüm: src/collect/menu_kazimasi.py ve app.py
+Çıktıyı nasıl doğruladım: Kazıma kodunu terminalde çalıştırarak tüm haftanın menüsünün eksiksiz çekildiğini CSV üzerinden teyit ettim. Dash uygulamasını (app.py) çalıştırıp tarayıcı üzerinde görsel arayüzü, çalışan sekmeleri ve temizlenmiş Apriori tablolarını bizzat test ettim.
