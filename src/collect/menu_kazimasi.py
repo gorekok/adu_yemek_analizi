@@ -20,61 +20,65 @@ def menu_kazandir():
         return
     
     soup = BeautifulSoup(response.text, 'html.parser')
-    
-    # Sayfadaki tüm metni aralarına yeni satır koyarak çekiyoruz
-    # Böylece HTML ne kadar karmaşık olursa olsun yukarıdan aşağıya temiz bir metin elde ederiz
     satirlar = soup.get_text(separator='\n', strip=True).split('\n')
     
     gunluk_menuler = {}
     aktif_tarih = None
     
-    # Tarih arama deseni
-    tarih_deseni = re.compile(r'\d{2}\.\d{2}\.\d{4}\s+(Pazartesi|Salı|Çarşamba|Perşembe|Cuma)', re.IGNORECASE)
+    # Sadece ana listedeki arada BOŞLUK olan tarihleri yakalar (Sol kutudaki tireli '04.12.2026-Cuma' formatını atlar)
+    tarih_deseni = re.compile(r'^(\d{2}\.\d{2}\.\d{4})\s+(Pazartesi|Salı|Çarşamba|Perşembe|Cuma)$', re.IGNORECASE)
     
     for satir in satirlar:
         satir = satir.strip()
         if not satir:
             continue
             
-        # 1. Durum: Satır bir tarih mi?
-        tarih_match = tarih_deseni.search(satir)
+        tarih_match = tarih_deseni.match(satir)
         if tarih_match:
-            # Yeni bir tarih bulduk, aktif tarihi güncelle
-            aktif_tarih = tarih_match.group(0)
+            aktif_tarih = f"{tarih_match.group(1)} {tarih_match.group(2).capitalize()}"
             if aktif_tarih not in gunluk_menuler:
                 gunluk_menuler[aktif_tarih] = []
             continue
             
-        # 2. Durum: Satırda yemek bilgisi var mı? (İçinde 'cal' geçiyorsa yemektir)
-        if aktif_tarih and 'cal' in satir.lower():
-            # "MERCİMEK ÇORBASI - 180 cal" gibi gelen veriyi temizle
+        if aktif_tarih and 'cal' in satir.lower() and len(gunluk_menuler[aktif_tarih]) < 4:
             temiz_yemek = satir.strip(' -|,\t')
-            gunluk_menuler[aktif_tarih].append(temiz_yemek)
+            if temiz_yemek not in gunluk_menuler[aktif_tarih]:
+                gunluk_menuler[aktif_tarih].append(temiz_yemek)
             
-    # Toplanan verileri DataFrame formatına çevirme
     menuler_listesi = []
     for tarih, yemekler in gunluk_menuler.items():
         if not yemekler:
             continue
-            
         satir_verisi = [tarih]
-        # İlk 4 yemeği ekle
         satir_verisi.extend(yemekler[:4])
-        
-        # Eğer 4'ten az yemek varsa boşluklarla doldur (Sütun sayısı sabit kalmalı)
         while len(satir_verisi) < 5:
             satir_verisi.append("")
-            
         menuler_listesi.append(satir_verisi)
         
     os.makedirs("data/raw", exist_ok=True)
     cikti_yolu = "data/raw/gunluk_menu.csv"
+    arsiv_yolu = "data/gercek_menu_arsivi.csv"
     
     if menuler_listesi:
-        df = pd.DataFrame(menuler_listesi, columns=["Tarih", "Yemek_1", "Yemek_2", "Yemek_3", "Yemek_4"])
-        df.to_csv(cikti_yolu, index=False, encoding="utf-8-sig")
-        print(f"Gerçek menü verileri tüm günler dahil edilerek {cikti_yolu} konumuna kaydedildi.")
-        print(df)
+        df_yeni = pd.DataFrame(menuler_listesi, columns=["Tarih", "Yemek_1", "Yemek_2", "Yemek_3", "Yemek_4"])
+        df_yeni["Siralama_Tarihi"] = pd.to_datetime(df_yeni["Tarih"].apply(lambda x: x.split()[0]), dayfirst=True)
+        df_yeni = df_yeni.sort_values(by="Siralama_Tarihi").drop(columns=["Siralama_Tarihi"])
+        
+        df_yeni.to_csv(cikti_yolu, index=False, encoding="utf-8-sig")
+        print(f"Güncel menüler (tekrarsız) kaydedildi ({len(df_yeni)} gün).")
+        
+        if os.path.exists(arsiv_yolu):
+            df_eski_arsiv = pd.read_csv(arsiv_yolu)
+            df_birlesik = pd.concat([df_eski_arsiv, df_yeni], ignore_index=True)
+            df_birlesik = df_birlesik.drop_duplicates(subset=["Tarih"], keep="last")
+        else:
+            df_birlesik = df_yeni.copy()
+            
+        df_birlesik["Siralama_Tarihi"] = pd.to_datetime(df_birlesik["Tarih"].apply(lambda x: x.split()[0]), dayfirst=True)
+        df_birlesik = df_birlesik.sort_values(by="Siralama_Tarihi", ascending=False).drop(columns=["Siralama_Tarihi"])
+        df_birlesik.to_csv(arsiv_yolu, index=False, encoding="utf-8-sig")
+        print(f"Kalıcı arşiv güncellendi. Toplam gün: {len(df_birlesik)}")
+        print(df_yeni)
     else:
         print("Uygun menü verisi bulunamadı.")
 
