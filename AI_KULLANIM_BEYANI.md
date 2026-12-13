@@ -39,3 +39,8 @@ Amaç: ADÜ resmi web sitesinde geçmiş dönem arşivlerinin bulunmaması ve Wa
 
 Tarih: 11.12.2026  Araç: Gemini
 Amaç: Web panelinin koyu antrasit tema (Darkly) ile sarı ve zümrüt yeşili renk paletine geçirilmesi, üst başlıktaki emojinin ve gereksiz özet kartlarının kaldırılması; güncel menü tablosunun en yeniden en eskiye sıralanması; günlük kalori grafiğinin günlük 2000 kcal ihtiyacına oranla sadeleştirilmesi ve en sık çıkan yemekler ile Apriori birliktelik kuralları grafiklerinin görsel açıdan zenginleştirilmesi.
+
+Tarih: 13.12.2026  Araç: Gemini
+Amaç: ADÜ Sağlık Kültür ve Spor Daire Başkanlığı'ndan (SKS) temin edilen 2025 ve 2026 yıllarına ait 23 aylık geçmiş menü Excel dosyalarının (2025 YEMEK MENÜSÜ.xlsx, 2026 YEMEK MENÜSÜ.xlsx) ayrıştırılarak yerel arşive (data/gercek_menu_arsivi.csv) aktarılması ve mevcut menülerden çıkarılan kalori sözlüğü ile eksik kalori bilgilerinin tamamlanması; Apriori birliktelik kuralları destek eşiğinin 2 yıllık geniş veri setine göre optimize edilmesi; web paneli açılışında güncel haftalık menülerin otomatik çekilmesinin sağlanması ve arayüzün Aydın Adnan Menderes Üniversitesi kurumsal renk paleti, logosu ve modern alt bilgi (footer) düzeniyle yeniden tasarlanması.
+İlgili dosya / bölüm: src/collect/sks_excel_aktar.py, src/analysis/birliktelik_analizi.py, src/analysis/kumeleme_analizi.py, app.py ve assets/adu_logo.png
+Çıktıyı nasıl doğruladım: SKS aktarım betiğini ve güncellenen analiz betiklerini terminalde çalıştırarak 2025-2026 dönemine ait yüzlerce menü gününün arşive eklendiğini, önümüzdeki haftanın menülerinin web kazıma ile çekildiğini ve Apriori kurallarının çeşitlendiğini doğruladım. Dash arayüzünü başlatarak tarayıcı üzerinde ADÜ kurumsal temasını, logoyu, filtreleri ve tüm grafikleri tek tek kontrol ettim.

@@ -21,8 +21,9 @@ def menu_birliktelik_analizi():
         sepet = []
         for col in yemek_sutunlari:
             if pd.notna(row[col]) and str(row[col]).strip() != "":
-                # "- 180 cal" kısmını temizleyip sadece yemek adını standart formatta al
+                # "- 180 cal" kısmını temizle ve yazım farklarını (ÇORBA / ÇORBASI vb.) normalize et
                 temiz_ad = re.sub(r'\s*-\s*\d+\s*cal.*', '', str(row[col]), flags=re.IGNORECASE).strip().title()
+                temiz_ad = re.sub(r'\bÇorba$', 'Çorbası', temiz_ad)
                 if temiz_ad:
                     sepet.append(temiz_ad)
         if sepet:
@@ -34,17 +35,19 @@ def menu_birliktelik_analizi():
     te_ary = te.fit(sepetler).transform(sepetler)
     df_trans = pd.DataFrame(te_ary, columns=te.columns_)
     
-    frequent_itemsets = apriori(df_trans, min_support=0.05, use_colnames=True)
+    # 450+ günlük geniş veri seti için destek eşiği %1.2 (en az 5-6 kez birlikte çıkma)
+    frequent_itemsets = apriori(df_trans, min_support=0.012, use_colnames=True)
     
     if frequent_itemsets.empty:
         print("Uyarı: Sık tekrar eden öğe bulunamadı.")
         return
         
-    kurallar = association_rules(frequent_itemsets, metric="confidence", min_threshold=0.2)
+    kurallar = association_rules(frequent_itemsets, metric="confidence", min_threshold=0.15)
+    kurallar = kurallar.sort_values(by=["lift", "confidence"], ascending=False)
     
-    print("\n--- Gerçek Verilerden Elde Edilen Birliktelik Kuralları ---")
+    print(f"\n--- Toplam {len(kurallar)} Birliktelik Kuralı Bulundu ---")
     if not kurallar.empty:
-        print(kurallar[['antecedents', 'consequents', 'support', 'confidence', 'lift']].head(10))
+        print(kurallar[['antecedents', 'consequents', 'support', 'confidence', 'lift']].head(15))
         
         os.makedirs("outputs", exist_ok=True)
         cikti_yolu = "outputs/birliktelik_sonuclari.csv"

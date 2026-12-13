@@ -1,501 +1,117 @@
 antecedents,consequents,antecedent support,consequent support,support,confidence,lift,representativity,leverage,conviction,zhangs_metric,jaccard,certainty,kulczynski
-frozenset({'Ezogeli̇n Çorbasi'}),frozenset({'Arnavut Usulü Tavuk Ci̇ğeri̇'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Arnavut Usulü Tavuk Ci̇ğeri̇'}),frozenset({'Ezogeli̇n Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Salçali Bulgur Pi̇lavi'}),frozenset({'Arnavut Usulü Tavuk Ci̇ğeri̇'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Arnavut Usulü Tavuk Ci̇ğeri̇'}),frozenset({'Salçali Bulgur Pi̇lavi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Ti̇rami̇su'}),frozenset({'Arnavut Usulü Tavuk Ci̇ğeri̇'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Arnavut Usulü Tavuk Ci̇ğeri̇'}),frozenset({'Ti̇rami̇su'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),frozenset({'Cacik'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Cacik'}),frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),frozenset({'Düğün Çorbasi'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Düğün Çorbasi'}),frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),frozenset({'Etli̇ Kuru Fasulye'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Etli̇ Kuru Fasulye'}),frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),frozenset({'Etli̇ Nohut'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Etli̇ Nohut'}),frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),frozenset({'Ezogeli̇n Çorbasi'}),0.2,0.2,0.1,0.5,2.5,1.0,0.06,1.6,0.7499999999999998,0.3333333333333333,0.37499999999999994,0.5
-frozenset({'Ezogeli̇n Çorbasi'}),frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),0.2,0.2,0.1,0.5,2.5,1.0,0.06,1.6,0.7499999999999998,0.3333333333333333,0.37499999999999994,0.5
-frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),frozenset({'Turşu'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Turşu'}),frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Köylü Çorba'}),frozenset({'Ayran'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Ayran'}),frozenset({'Köylü Çorba'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Ayran'}),frozenset({'Makarna'}),0.2,0.3,0.1,0.5,1.6666666666666667,1.0,0.04000000000000001,1.4,0.5,0.25,0.28571428571428575,0.4166666666666667
-frozenset({'Makarna'}),frozenset({'Ayran'}),0.3,0.2,0.1,0.33333333333333337,1.6666666666666667,1.0,0.04000000000000001,1.2000000000000002,0.5714285714285716,0.25,0.16666666666666669,0.4166666666666667
-frozenset({'Ayran'}),frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),0.2,0.2,0.1,0.5,2.5,1.0,0.06,1.6,0.7499999999999998,0.3333333333333333,0.37499999999999994,0.5
-frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),frozenset({'Ayran'}),0.2,0.2,0.1,0.5,2.5,1.0,0.06,1.6,0.7499999999999998,0.3333333333333333,0.37499999999999994,0.5
-frozenset({'Ayran'}),frozenset({'Tarhana Çorbasi'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Tarhana Çorbasi'}),frozenset({'Ayran'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Ayran'}),frozenset({'Tavuk Döner&Patates'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Tavuk Döner&Patates'}),frozenset({'Ayran'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Ayran'}),frozenset({'Şi̇ni̇tzel&Patates Kizartmasi'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Şi̇ni̇tzel&Patates Kizartmasi'}),frozenset({'Ayran'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Cacik'}),frozenset({'Düğün Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Düğün Çorbasi'}),frozenset({'Cacik'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Etli̇ Nohut'}),frozenset({'Cacik'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Cacik'}),frozenset({'Etli̇ Nohut'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Domates Çorbasi'}),frozenset({'Peyni̇r Tatlisi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Peyni̇r Tatlisi'}),frozenset({'Domates Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tavuk Sote'}),frozenset({'Domates Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Domates Çorbasi'}),frozenset({'Tavuk Sote'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),frozenset({'Domates Çorbasi'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Domates Çorbasi'}),frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Etli̇ Nohut'}),frozenset({'Düğün Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Düğün Çorbasi'}),frozenset({'Etli̇ Nohut'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Etli̇ Kuru Fasulye'}),frozenset({'Ezogeli̇n Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Ezogeli̇n Çorbasi'}),frozenset({'Etli̇ Kuru Fasulye'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Etli̇ Kuru Fasulye'}),frozenset({'Turşu'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Turşu'}),frozenset({'Etli̇ Kuru Fasulye'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Salçali Bulgur Pi̇lavi'}),frozenset({'Ezogeli̇n Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Ezogeli̇n Çorbasi'}),frozenset({'Salçali Bulgur Pi̇lavi'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Ti̇rami̇su'}),frozenset({'Ezogeli̇n Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Ezogeli̇n Çorbasi'}),frozenset({'Ti̇rami̇su'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Turşu'}),frozenset({'Ezogeli̇n Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Ezogeli̇n Çorbasi'}),frozenset({'Turşu'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Kremali Sebze Çorbasi'}),frozenset({'Mor Sultan'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Mor Sultan'}),frozenset({'Kremali Sebze Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Kremali Sebze Çorbasi'}),frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),frozenset({'Kremali Sebze Çorbasi'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Patlican Musakka'}),frozenset({'Kremali Sebze Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Kremali Sebze Çorbasi'}),frozenset({'Patlican Musakka'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Köylü Çorba'}),frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),frozenset({'Köylü Çorba'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Köylü Çorba'}),frozenset({'Tavuk Döner&Patates'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tavuk Döner&Patates'}),frozenset({'Köylü Çorba'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Merci̇mek Çorbasi'}),frozenset({'Makarna'}),0.2,0.3,0.1,0.5,1.6666666666666667,1.0,0.04000000000000001,1.4,0.5,0.25,0.28571428571428575,0.4166666666666667
-frozenset({'Makarna'}),frozenset({'Merci̇mek Çorbasi'}),0.3,0.2,0.1,0.33333333333333337,1.6666666666666667,1.0,0.04000000000000001,1.2000000000000002,0.5714285714285716,0.25,0.16666666666666669,0.4166666666666667
-frozenset({'Mevsi̇m Salata'}),frozenset({'Makarna'}),0.1,0.3,0.1,1.0,3.3333333333333335,1.0,0.07,inf,0.7777777777777778,0.3333333333333333,1.0,0.6666666666666667
-frozenset({'Makarna'}),frozenset({'Mevsi̇m Salata'}),0.3,0.1,0.1,0.33333333333333337,3.3333333333333335,1.0,0.07,1.35,1.0000000000000002,0.3333333333333333,0.2592592592592593,0.6666666666666667
-frozenset({'Meyve'}),frozenset({'Makarna'}),0.1,0.3,0.1,1.0,3.3333333333333335,1.0,0.07,inf,0.7777777777777778,0.3333333333333333,1.0,0.6666666666666667
-frozenset({'Makarna'}),frozenset({'Meyve'}),0.3,0.1,0.1,0.33333333333333337,3.3333333333333335,1.0,0.07,1.35,1.0000000000000002,0.3333333333333333,0.2592592592592593,0.6666666666666667
-frozenset({'Makarna'}),frozenset({'Mi̇sket Köfte&Püre'}),0.3,0.1,0.1,0.33333333333333337,3.3333333333333335,1.0,0.07,1.35,1.0000000000000002,0.3333333333333333,0.2592592592592593,0.6666666666666667
-frozenset({'Mi̇sket Köfte&Püre'}),frozenset({'Makarna'}),0.1,0.3,0.1,1.0,3.3333333333333335,1.0,0.07,inf,0.7777777777777778,0.3333333333333333,1.0,0.6666666666666667
-frozenset({'Makarna'}),frozenset({'Tarhana Çorbasi'}),0.3,0.1,0.1,0.33333333333333337,3.3333333333333335,1.0,0.07,1.35,1.0000000000000002,0.3333333333333333,0.2592592592592593,0.6666666666666667
-frozenset({'Tarhana Çorbasi'}),frozenset({'Makarna'}),0.1,0.3,0.1,1.0,3.3333333333333335,1.0,0.07,inf,0.7777777777777778,0.3333333333333333,1.0,0.6666666666666667
-frozenset({'Tavuk Güveç'}),frozenset({'Makarna'}),0.1,0.3,0.1,1.0,3.3333333333333335,1.0,0.07,inf,0.7777777777777778,0.3333333333333333,1.0,0.6666666666666667
-frozenset({'Makarna'}),frozenset({'Tavuk Güveç'}),0.3,0.1,0.1,0.33333333333333337,3.3333333333333335,1.0,0.07,1.35,1.0000000000000002,0.3333333333333333,0.2592592592592593,0.6666666666666667
-frozenset({'Yayla Çorbasi'}),frozenset({'Makarna'}),0.1,0.3,0.1,1.0,3.3333333333333335,1.0,0.07,inf,0.7777777777777778,0.3333333333333333,1.0,0.6666666666666667
-frozenset({'Makarna'}),frozenset({'Yayla Çorbasi'}),0.3,0.1,0.1,0.33333333333333337,3.3333333333333335,1.0,0.07,1.35,1.0000000000000002,0.3333333333333333,0.2592592592592593,0.6666666666666667
-frozenset({'Şi̇ni̇tzel&Patates Kizartmasi'}),frozenset({'Makarna'}),0.1,0.3,0.1,1.0,3.3333333333333335,1.0,0.07,inf,0.7777777777777778,0.3333333333333333,1.0,0.6666666666666667
-frozenset({'Makarna'}),frozenset({'Şi̇ni̇tzel&Patates Kizartmasi'}),0.3,0.1,0.1,0.33333333333333337,3.3333333333333335,1.0,0.07,1.35,1.0000000000000002,0.3333333333333333,0.2592592592592593,0.6666666666666667
-frozenset({'Merci̇mek Çorbasi'}),frozenset({'Mevsi̇m Salata'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Mevsi̇m Salata'}),frozenset({'Merci̇mek Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Merci̇mek Çorbasi'}),frozenset({'Mi̇sket Köfte&Püre'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Mi̇sket Köfte&Püre'}),frozenset({'Merci̇mek Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Rosto Köfte-Püre'}),frozenset({'Merci̇mek Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Merci̇mek Çorbasi'}),frozenset({'Rosto Köfte-Püre'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Merci̇mek Çorbasi'}),frozenset({'Supangle'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Supangle'}),frozenset({'Merci̇mek Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),frozenset({'Merci̇mek Çorbasi'}),0.2,0.2,0.1,0.5,2.5,1.0,0.06,1.6,0.7499999999999998,0.3333333333333333,0.37499999999999994,0.5
-frozenset({'Merci̇mek Çorbasi'}),frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),0.2,0.2,0.1,0.5,2.5,1.0,0.06,1.6,0.7499999999999998,0.3333333333333333,0.37499999999999994,0.5
-frozenset({'Mevsi̇m Salata'}),frozenset({'Mi̇sket Köfte&Püre'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Mi̇sket Köfte&Püre'}),frozenset({'Mevsi̇m Salata'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Meyve'}),frozenset({'Tavuk Güveç'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tavuk Güveç'}),frozenset({'Meyve'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Yayla Çorbasi'}),frozenset({'Meyve'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Meyve'}),frozenset({'Yayla Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Mor Sultan'}),frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),frozenset({'Mor Sultan'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Patlican Musakka'}),frozenset({'Mor Sultan'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Mor Sultan'}),frozenset({'Patlican Musakka'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Patlican Musakka'}),frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),frozenset({'Patlican Musakka'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Tavuk Döner&Patates'}),frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),frozenset({'Tavuk Döner&Patates'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Tavuk Sote'}),frozenset({'Peyni̇r Tatlisi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Peyni̇r Tatlisi'}),frozenset({'Tavuk Sote'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),frozenset({'Peyni̇r Tatlisi'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Peyni̇r Tatlisi'}),frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Rosto Köfte-Püre'}),frozenset({'Supangle'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Supangle'}),frozenset({'Rosto Köfte-Püre'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),frozenset({'Rosto Köfte-Püre'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Rosto Köfte-Püre'}),frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Ti̇rami̇su'}),frozenset({'Salçali Bulgur Pi̇lavi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Salçali Bulgur Pi̇lavi'}),frozenset({'Ti̇rami̇su'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),frozenset({'Supangle'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Supangle'}),frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Şi̇ni̇tzel&Patates Kizartmasi'}),frozenset({'Tarhana Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tarhana Çorbasi'}),frozenset({'Şi̇ni̇tzel&Patates Kizartmasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Yayla Çorbasi'}),frozenset({'Tavuk Güveç'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tavuk Güveç'}),frozenset({'Yayla Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tavuk Sote'}),frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),frozenset({'Tavuk Sote'}),0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-"frozenset({'Salçali Bulgur Pi̇lavi', 'Ezogeli̇n Çorbasi'})",frozenset({'Arnavut Usulü Tavuk Ci̇ğeri̇'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Salçali Bulgur Pi̇lavi', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})",frozenset({'Ezogeli̇n Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Ezogeli̇n Çorbasi', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})",frozenset({'Salçali Bulgur Pi̇lavi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Salçali Bulgur Pi̇lavi'}),"frozenset({'Ezogeli̇n Çorbasi', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Ezogeli̇n Çorbasi'}),"frozenset({'Salçali Bulgur Pi̇lavi', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Arnavut Usulü Tavuk Ci̇ğeri̇'}),"frozenset({'Salçali Bulgur Pi̇lavi', 'Ezogeli̇n Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Ti̇rami̇su', 'Ezogeli̇n Çorbasi'})",frozenset({'Arnavut Usulü Tavuk Ci̇ğeri̇'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Ti̇rami̇su', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})",frozenset({'Ezogeli̇n Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Ezogeli̇n Çorbasi', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})",frozenset({'Ti̇rami̇su'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Ti̇rami̇su'}),"frozenset({'Ezogeli̇n Çorbasi', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Ezogeli̇n Çorbasi'}),"frozenset({'Ti̇rami̇su', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Arnavut Usulü Tavuk Ci̇ğeri̇'}),"frozenset({'Ti̇rami̇su', 'Ezogeli̇n Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Ti̇rami̇su', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})",frozenset({'Salçali Bulgur Pi̇lavi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Salçali Bulgur Pi̇lavi', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})",frozenset({'Ti̇rami̇su'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Ti̇rami̇su', 'Salçali Bulgur Pi̇lavi'})",frozenset({'Arnavut Usulü Tavuk Ci̇ğeri̇'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Arnavut Usulü Tavuk Ci̇ğeri̇'}),"frozenset({'Ti̇rami̇su', 'Salçali Bulgur Pi̇lavi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Ti̇rami̇su'}),"frozenset({'Salçali Bulgur Pi̇lavi', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Salçali Bulgur Pi̇lavi'}),"frozenset({'Ti̇rami̇su', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Cacik'})",frozenset({'Düğün Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Düğün Çorbasi'})",frozenset({'Cacik'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Cacik', 'Düğün Çorbasi'})",frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),"frozenset({'Cacik', 'Düğün Çorbasi'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Cacik'}),"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Düğün Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Düğün Çorbasi'}),"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Cacik'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Etli̇ Nohut'})",frozenset({'Cacik'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Cacik'})",frozenset({'Etli̇ Nohut'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Etli̇ Nohut', 'Cacik'})",frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),"frozenset({'Etli̇ Nohut', 'Cacik'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Etli̇ Nohut'}),"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Cacik'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Cacik'}),"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Etli̇ Nohut'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Etli̇ Nohut'})",frozenset({'Düğün Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Düğün Çorbasi'})",frozenset({'Etli̇ Nohut'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Etli̇ Nohut', 'Düğün Çorbasi'})",frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),"frozenset({'Etli̇ Nohut', 'Düğün Çorbasi'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Etli̇ Nohut'}),"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Düğün Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Düğün Çorbasi'}),"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Etli̇ Nohut'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Etli̇ Kuru Fasulye'})",frozenset({'Ezogeli̇n Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Ezogeli̇n Çorbasi'})",frozenset({'Etli̇ Kuru Fasulye'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Etli̇ Kuru Fasulye', 'Ezogeli̇n Çorbasi'})",frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),"frozenset({'Etli̇ Kuru Fasulye', 'Ezogeli̇n Çorbasi'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Etli̇ Kuru Fasulye'}),"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Ezogeli̇n Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Ezogeli̇n Çorbasi'}),"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Etli̇ Kuru Fasulye'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Etli̇ Kuru Fasulye'})",frozenset({'Turşu'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Turşu'})",frozenset({'Etli̇ Kuru Fasulye'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Etli̇ Kuru Fasulye', 'Turşu'})",frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),"frozenset({'Etli̇ Kuru Fasulye', 'Turşu'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Etli̇ Kuru Fasulye'}),"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Turşu'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Turşu'}),"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Etli̇ Kuru Fasulye'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Turşu'})",frozenset({'Ezogeli̇n Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Ezogeli̇n Çorbasi'})",frozenset({'Turşu'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Turşu', 'Ezogeli̇n Çorbasi'})",frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),"frozenset({'Turşu', 'Ezogeli̇n Çorbasi'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Turşu'}),"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Ezogeli̇n Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Ezogeli̇n Çorbasi'}),"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Turşu'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-"frozenset({'Köylü Çorba', 'Ayran'})",frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Köylü Çorba', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",frozenset({'Ayran'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Ayran', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",frozenset({'Köylü Çorba'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Köylü Çorba'}),"frozenset({'Ayran', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Ayran'}),"frozenset({'Köylü Çorba', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),"frozenset({'Köylü Çorba', 'Ayran'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-"frozenset({'Köylü Çorba', 'Ayran'})",frozenset({'Tavuk Döner&Patates'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Köylü Çorba', 'Tavuk Döner&Patates'})",frozenset({'Ayran'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Ayran', 'Tavuk Döner&Patates'})",frozenset({'Köylü Çorba'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Köylü Çorba'}),"frozenset({'Ayran', 'Tavuk Döner&Patates'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Ayran'}),"frozenset({'Köylü Çorba', 'Tavuk Döner&Patates'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Tavuk Döner&Patates'}),"frozenset({'Köylü Çorba', 'Ayran'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Ayran', 'Makarna'})",frozenset({'Tarhana Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Ayran', 'Tarhana Çorbasi'})",frozenset({'Makarna'}),0.1,0.3,0.1,1.0,3.3333333333333335,1.0,0.07,inf,0.7777777777777778,0.3333333333333333,1.0,0.6666666666666667
-"frozenset({'Tarhana Çorbasi', 'Makarna'})",frozenset({'Ayran'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Ayran'}),"frozenset({'Tarhana Çorbasi', 'Makarna'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Makarna'}),"frozenset({'Ayran', 'Tarhana Çorbasi'})",0.3,0.1,0.1,0.33333333333333337,3.3333333333333335,1.0,0.07,1.35,1.0000000000000002,0.3333333333333333,0.2592592592592593,0.6666666666666667
-frozenset({'Tarhana Çorbasi'}),"frozenset({'Ayran', 'Makarna'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Ayran', 'Şi̇ni̇tzel&Patates Kizartmasi'})",frozenset({'Makarna'}),0.1,0.3,0.1,1.0,3.3333333333333335,1.0,0.07,inf,0.7777777777777778,0.3333333333333333,1.0,0.6666666666666667
-"frozenset({'Ayran', 'Makarna'})",frozenset({'Şi̇ni̇tzel&Patates Kizartmasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Şi̇ni̇tzel&Patates Kizartmasi', 'Makarna'})",frozenset({'Ayran'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Ayran'}),"frozenset({'Şi̇ni̇tzel&Patates Kizartmasi', 'Makarna'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Şi̇ni̇tzel&Patates Kizartmasi'}),"frozenset({'Ayran', 'Makarna'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Makarna'}),"frozenset({'Ayran', 'Şi̇ni̇tzel&Patates Kizartmasi'})",0.3,0.1,0.1,0.33333333333333337,3.3333333333333335,1.0,0.07,1.35,1.0000000000000002,0.3333333333333333,0.2592592592592593,0.6666666666666667
-"frozenset({'Ayran', 'Tavuk Döner&Patates'})",frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Ayran', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",frozenset({'Tavuk Döner&Patates'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tavuk Döner&Patates', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",frozenset({'Ayran'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Ayran'}),"frozenset({'Tavuk Döner&Patates', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Tavuk Döner&Patates'}),"frozenset({'Ayran', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),"frozenset({'Ayran', 'Tavuk Döner&Patates'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-"frozenset({'Ayran', 'Şi̇ni̇tzel&Patates Kizartmasi'})",frozenset({'Tarhana Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Ayran', 'Tarhana Çorbasi'})",frozenset({'Şi̇ni̇tzel&Patates Kizartmasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Şi̇ni̇tzel&Patates Kizartmasi', 'Tarhana Çorbasi'})",frozenset({'Ayran'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Ayran'}),"frozenset({'Şi̇ni̇tzel&Patates Kizartmasi', 'Tarhana Çorbasi'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Şi̇ni̇tzel&Patates Kizartmasi'}),"frozenset({'Ayran', 'Tarhana Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tarhana Çorbasi'}),"frozenset({'Ayran', 'Şi̇ni̇tzel&Patates Kizartmasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Etli̇ Nohut', 'Cacik'})",frozenset({'Düğün Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Etli̇ Nohut', 'Düğün Çorbasi'})",frozenset({'Cacik'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Cacik', 'Düğün Çorbasi'})",frozenset({'Etli̇ Nohut'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Etli̇ Nohut'}),"frozenset({'Cacik', 'Düğün Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Cacik'}),"frozenset({'Etli̇ Nohut', 'Düğün Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Düğün Çorbasi'}),"frozenset({'Etli̇ Nohut', 'Cacik'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tavuk Sote', 'Domates Çorbasi'})",frozenset({'Peyni̇r Tatlisi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tavuk Sote', 'Peyni̇r Tatlisi'})",frozenset({'Domates Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Domates Çorbasi', 'Peyni̇r Tatlisi'})",frozenset({'Tavuk Sote'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tavuk Sote'}),"frozenset({'Domates Çorbasi', 'Peyni̇r Tatlisi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Domates Çorbasi'}),"frozenset({'Tavuk Sote', 'Peyni̇r Tatlisi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Peyni̇r Tatlisi'}),"frozenset({'Tavuk Sote', 'Domates Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Domates Çorbasi'})",frozenset({'Peyni̇r Tatlisi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Peyni̇r Tatlisi'})",frozenset({'Domates Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Domates Çorbasi', 'Peyni̇r Tatlisi'})",frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),"frozenset({'Domates Çorbasi', 'Peyni̇r Tatlisi'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Domates Çorbasi'}),"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Peyni̇r Tatlisi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Peyni̇r Tatlisi'}),"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Domates Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tavuk Sote', 'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'})",frozenset({'Domates Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tavuk Sote', 'Domates Çorbasi'})",frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Domates Çorbasi'})",frozenset({'Tavuk Sote'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tavuk Sote'}),"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Domates Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),"frozenset({'Tavuk Sote', 'Domates Çorbasi'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Domates Çorbasi'}),"frozenset({'Tavuk Sote', 'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Etli̇ Kuru Fasulye', 'Turşu'})",frozenset({'Ezogeli̇n Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Etli̇ Kuru Fasulye', 'Ezogeli̇n Çorbasi'})",frozenset({'Turşu'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Turşu', 'Ezogeli̇n Çorbasi'})",frozenset({'Etli̇ Kuru Fasulye'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Etli̇ Kuru Fasulye'}),"frozenset({'Turşu', 'Ezogeli̇n Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Turşu'}),"frozenset({'Etli̇ Kuru Fasulye', 'Ezogeli̇n Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Ezogeli̇n Çorbasi'}),"frozenset({'Etli̇ Kuru Fasulye', 'Turşu'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-"frozenset({'Ti̇rami̇su', 'Ezogeli̇n Çorbasi'})",frozenset({'Salçali Bulgur Pi̇lavi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Ti̇rami̇su', 'Salçali Bulgur Pi̇lavi'})",frozenset({'Ezogeli̇n Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Salçali Bulgur Pi̇lavi', 'Ezogeli̇n Çorbasi'})",frozenset({'Ti̇rami̇su'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Ti̇rami̇su'}),"frozenset({'Salçali Bulgur Pi̇lavi', 'Ezogeli̇n Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Ezogeli̇n Çorbasi'}),"frozenset({'Ti̇rami̇su', 'Salçali Bulgur Pi̇lavi'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Salçali Bulgur Pi̇lavi'}),"frozenset({'Ti̇rami̇su', 'Ezogeli̇n Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Kremali Sebze Çorbasi', 'Mor Sultan'})",frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi', 'Mor Sultan'})",frozenset({'Kremali Sebze Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Kremali Sebze Çorbasi', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",frozenset({'Mor Sultan'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Mor Sultan'}),"frozenset({'Kremali Sebze Çorbasi', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Kremali Sebze Çorbasi'}),"frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi', 'Mor Sultan'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),"frozenset({'Kremali Sebze Çorbasi', 'Mor Sultan'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-"frozenset({'Patlican Musakka', 'Kremali Sebze Çorbasi'})",frozenset({'Mor Sultan'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Patlican Musakka', 'Mor Sultan'})",frozenset({'Kremali Sebze Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Kremali Sebze Çorbasi', 'Mor Sultan'})",frozenset({'Patlican Musakka'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Patlican Musakka'}),"frozenset({'Kremali Sebze Çorbasi', 'Mor Sultan'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Kremali Sebze Çorbasi'}),"frozenset({'Patlican Musakka', 'Mor Sultan'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Mor Sultan'}),"frozenset({'Patlican Musakka', 'Kremali Sebze Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Patlican Musakka', 'Kremali Sebze Çorbasi'})",frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Patlican Musakka', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",frozenset({'Kremali Sebze Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Kremali Sebze Çorbasi', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",frozenset({'Patlican Musakka'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Patlican Musakka'}),"frozenset({'Kremali Sebze Çorbasi', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Kremali Sebze Çorbasi'}),"frozenset({'Patlican Musakka', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),"frozenset({'Patlican Musakka', 'Kremali Sebze Çorbasi'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-"frozenset({'Köylü Çorba', 'Tavuk Döner&Patates'})",frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Köylü Çorba', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",frozenset({'Tavuk Döner&Patates'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tavuk Döner&Patates', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",frozenset({'Köylü Çorba'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Köylü Çorba'}),"frozenset({'Tavuk Döner&Patates', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tavuk Döner&Patates'}),"frozenset({'Köylü Çorba', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),"frozenset({'Köylü Çorba', 'Tavuk Döner&Patates'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-"frozenset({'Merci̇mek Çorbasi', 'Mevsi̇m Salata'})",frozenset({'Makarna'}),0.1,0.3,0.1,1.0,3.3333333333333335,1.0,0.07,inf,0.7777777777777778,0.3333333333333333,1.0,0.6666666666666667
-"frozenset({'Merci̇mek Çorbasi', 'Makarna'})",frozenset({'Mevsi̇m Salata'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Mevsi̇m Salata', 'Makarna'})",frozenset({'Merci̇mek Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Merci̇mek Çorbasi'}),"frozenset({'Mevsi̇m Salata', 'Makarna'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Mevsi̇m Salata'}),"frozenset({'Merci̇mek Çorbasi', 'Makarna'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Makarna'}),"frozenset({'Merci̇mek Çorbasi', 'Mevsi̇m Salata'})",0.3,0.1,0.1,0.33333333333333337,3.3333333333333335,1.0,0.07,1.35,1.0000000000000002,0.3333333333333333,0.2592592592592593,0.6666666666666667
-"frozenset({'Merci̇mek Çorbasi', 'Makarna'})",frozenset({'Mi̇sket Köfte&Püre'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Merci̇mek Çorbasi', 'Mi̇sket Köfte&Püre'})",frozenset({'Makarna'}),0.1,0.3,0.1,1.0,3.3333333333333335,1.0,0.07,inf,0.7777777777777778,0.3333333333333333,1.0,0.6666666666666667
-"frozenset({'Makarna', 'Mi̇sket Köfte&Püre'})",frozenset({'Merci̇mek Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Merci̇mek Çorbasi'}),"frozenset({'Makarna', 'Mi̇sket Köfte&Püre'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Makarna'}),"frozenset({'Merci̇mek Çorbasi', 'Mi̇sket Köfte&Püre'})",0.3,0.1,0.1,0.33333333333333337,3.3333333333333335,1.0,0.07,1.35,1.0000000000000002,0.3333333333333333,0.2592592592592593,0.6666666666666667
-frozenset({'Mi̇sket Köfte&Püre'}),"frozenset({'Merci̇mek Çorbasi', 'Makarna'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Mevsi̇m Salata', 'Makarna'})",frozenset({'Mi̇sket Köfte&Püre'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Mevsi̇m Salata', 'Mi̇sket Köfte&Püre'})",frozenset({'Makarna'}),0.1,0.3,0.1,1.0,3.3333333333333335,1.0,0.07,inf,0.7777777777777778,0.3333333333333333,1.0,0.6666666666666667
-"frozenset({'Makarna', 'Mi̇sket Köfte&Püre'})",frozenset({'Mevsi̇m Salata'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Mevsi̇m Salata'}),"frozenset({'Makarna', 'Mi̇sket Köfte&Püre'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Makarna'}),"frozenset({'Mevsi̇m Salata', 'Mi̇sket Köfte&Püre'})",0.3,0.1,0.1,0.33333333333333337,3.3333333333333335,1.0,0.07,1.35,1.0000000000000002,0.3333333333333333,0.2592592592592593,0.6666666666666667
-frozenset({'Mi̇sket Köfte&Püre'}),"frozenset({'Mevsi̇m Salata', 'Makarna'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Meyve', 'Tavuk Güveç'})",frozenset({'Makarna'}),0.1,0.3,0.1,1.0,3.3333333333333335,1.0,0.07,inf,0.7777777777777778,0.3333333333333333,1.0,0.6666666666666667
-"frozenset({'Makarna', 'Tavuk Güveç'})",frozenset({'Meyve'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Meyve', 'Makarna'})",frozenset({'Tavuk Güveç'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tavuk Güveç'}),"frozenset({'Meyve', 'Makarna'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Meyve'}),"frozenset({'Makarna', 'Tavuk Güveç'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Makarna'}),"frozenset({'Meyve', 'Tavuk Güveç'})",0.3,0.1,0.1,0.33333333333333337,3.3333333333333335,1.0,0.07,1.35,1.0000000000000002,0.3333333333333333,0.2592592592592593,0.6666666666666667
-"frozenset({'Yayla Çorbasi', 'Meyve'})",frozenset({'Makarna'}),0.1,0.3,0.1,1.0,3.3333333333333335,1.0,0.07,inf,0.7777777777777778,0.3333333333333333,1.0,0.6666666666666667
-"frozenset({'Yayla Çorbasi', 'Makarna'})",frozenset({'Meyve'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Meyve', 'Makarna'})",frozenset({'Yayla Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Yayla Çorbasi'}),"frozenset({'Meyve', 'Makarna'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Meyve'}),"frozenset({'Yayla Çorbasi', 'Makarna'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Makarna'}),"frozenset({'Yayla Çorbasi', 'Meyve'})",0.3,0.1,0.1,0.33333333333333337,3.3333333333333335,1.0,0.07,1.35,1.0000000000000002,0.3333333333333333,0.2592592592592593,0.6666666666666667
-"frozenset({'Şi̇ni̇tzel&Patates Kizartmasi', 'Makarna'})",frozenset({'Tarhana Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tarhana Çorbasi', 'Makarna'})",frozenset({'Şi̇ni̇tzel&Patates Kizartmasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Şi̇ni̇tzel&Patates Kizartmasi', 'Tarhana Çorbasi'})",frozenset({'Makarna'}),0.1,0.3,0.1,1.0,3.3333333333333335,1.0,0.07,inf,0.7777777777777778,0.3333333333333333,1.0,0.6666666666666667
-frozenset({'Makarna'}),"frozenset({'Şi̇ni̇tzel&Patates Kizartmasi', 'Tarhana Çorbasi'})",0.3,0.1,0.1,0.33333333333333337,3.3333333333333335,1.0,0.07,1.35,1.0000000000000002,0.3333333333333333,0.2592592592592593,0.6666666666666667
-frozenset({'Şi̇ni̇tzel&Patates Kizartmasi'}),"frozenset({'Tarhana Çorbasi', 'Makarna'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tarhana Çorbasi'}),"frozenset({'Şi̇ni̇tzel&Patates Kizartmasi', 'Makarna'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Yayla Çorbasi', 'Tavuk Güveç'})",frozenset({'Makarna'}),0.1,0.3,0.1,1.0,3.3333333333333335,1.0,0.07,inf,0.7777777777777778,0.3333333333333333,1.0,0.6666666666666667
-"frozenset({'Yayla Çorbasi', 'Makarna'})",frozenset({'Tavuk Güveç'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Makarna', 'Tavuk Güveç'})",frozenset({'Yayla Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Yayla Çorbasi'}),"frozenset({'Makarna', 'Tavuk Güveç'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tavuk Güveç'}),"frozenset({'Yayla Çorbasi', 'Makarna'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Makarna'}),"frozenset({'Yayla Çorbasi', 'Tavuk Güveç'})",0.3,0.1,0.1,0.33333333333333337,3.3333333333333335,1.0,0.07,1.35,1.0000000000000002,0.3333333333333333,0.2592592592592593,0.6666666666666667
-"frozenset({'Merci̇mek Çorbasi', 'Mevsi̇m Salata'})",frozenset({'Mi̇sket Köfte&Püre'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Merci̇mek Çorbasi', 'Mi̇sket Köfte&Püre'})",frozenset({'Mevsi̇m Salata'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Mevsi̇m Salata', 'Mi̇sket Köfte&Püre'})",frozenset({'Merci̇mek Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Merci̇mek Çorbasi'}),"frozenset({'Mevsi̇m Salata', 'Mi̇sket Köfte&Püre'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Mevsi̇m Salata'}),"frozenset({'Merci̇mek Çorbasi', 'Mi̇sket Köfte&Püre'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Mi̇sket Köfte&Püre'}),"frozenset({'Merci̇mek Çorbasi', 'Mevsi̇m Salata'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Rosto Köfte-Püre', 'Merci̇mek Çorbasi'})",frozenset({'Supangle'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Rosto Köfte-Püre', 'Supangle'})",frozenset({'Merci̇mek Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Merci̇mek Çorbasi', 'Supangle'})",frozenset({'Rosto Köfte-Püre'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Rosto Köfte-Püre'}),"frozenset({'Merci̇mek Çorbasi', 'Supangle'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Merci̇mek Çorbasi'}),"frozenset({'Rosto Köfte-Püre', 'Supangle'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Supangle'}),"frozenset({'Rosto Köfte-Püre', 'Merci̇mek Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Rosto Köfte-Püre'})",frozenset({'Merci̇mek Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Merci̇mek Çorbasi'})",frozenset({'Rosto Köfte-Püre'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Rosto Köfte-Püre', 'Merci̇mek Çorbasi'})",frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),"frozenset({'Rosto Köfte-Püre', 'Merci̇mek Çorbasi'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Rosto Köfte-Püre'}),"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Merci̇mek Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Merci̇mek Çorbasi'}),"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Rosto Köfte-Püre'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Merci̇mek Çorbasi'})",frozenset({'Supangle'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Supangle'})",frozenset({'Merci̇mek Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Merci̇mek Çorbasi', 'Supangle'})",frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),"frozenset({'Merci̇mek Çorbasi', 'Supangle'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Merci̇mek Çorbasi'}),"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Supangle'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Supangle'}),"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Merci̇mek Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Yayla Çorbasi', 'Meyve'})",frozenset({'Tavuk Güveç'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Yayla Çorbasi', 'Tavuk Güveç'})",frozenset({'Meyve'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Meyve', 'Tavuk Güveç'})",frozenset({'Yayla Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Yayla Çorbasi'}),"frozenset({'Meyve', 'Tavuk Güveç'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Meyve'}),"frozenset({'Yayla Çorbasi', 'Tavuk Güveç'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tavuk Güveç'}),"frozenset({'Yayla Çorbasi', 'Meyve'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Patlican Musakka', 'Mor Sultan'})",frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Patlican Musakka', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",frozenset({'Mor Sultan'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi', 'Mor Sultan'})",frozenset({'Patlican Musakka'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Patlican Musakka'}),"frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi', 'Mor Sultan'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Mor Sultan'}),"frozenset({'Patlican Musakka', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),"frozenset({'Patlican Musakka', 'Mor Sultan'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-"frozenset({'Tavuk Sote', 'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'})",frozenset({'Peyni̇r Tatlisi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tavuk Sote', 'Peyni̇r Tatlisi'})",frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Peyni̇r Tatlisi'})",frozenset({'Tavuk Sote'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tavuk Sote'}),"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Peyni̇r Tatlisi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),"frozenset({'Tavuk Sote', 'Peyni̇r Tatlisi'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Peyni̇r Tatlisi'}),"frozenset({'Tavuk Sote', 'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Rosto Köfte-Püre'})",frozenset({'Supangle'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Supangle'})",frozenset({'Rosto Köfte-Püre'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Rosto Köfte-Püre', 'Supangle'})",frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),"frozenset({'Rosto Köfte-Püre', 'Supangle'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Rosto Köfte-Püre'}),"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Supangle'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Supangle'}),"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Rosto Köfte-Püre'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Ti̇rami̇su', 'Ezogeli̇n Çorbasi', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})",frozenset({'Salçali Bulgur Pi̇lavi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Ti̇rami̇su', 'Salçali Bulgur Pi̇lavi', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})",frozenset({'Ezogeli̇n Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Salçali Bulgur Pi̇lavi', 'Ezogeli̇n Çorbasi', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})",frozenset({'Ti̇rami̇su'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Ti̇rami̇su', 'Ezogeli̇n Çorbasi', 'Salçali Bulgur Pi̇lavi'})",frozenset({'Arnavut Usulü Tavuk Ci̇ğeri̇'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Ti̇rami̇su', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})","frozenset({'Salçali Bulgur Pi̇lavi', 'Ezogeli̇n Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Ezogeli̇n Çorbasi', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})","frozenset({'Ti̇rami̇su', 'Salçali Bulgur Pi̇lavi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Salçali Bulgur Pi̇lavi', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})","frozenset({'Ti̇rami̇su', 'Ezogeli̇n Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Ti̇rami̇su', 'Ezogeli̇n Çorbasi'})","frozenset({'Salçali Bulgur Pi̇lavi', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Ti̇rami̇su', 'Salçali Bulgur Pi̇lavi'})","frozenset({'Ezogeli̇n Çorbasi', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Salçali Bulgur Pi̇lavi', 'Ezogeli̇n Çorbasi'})","frozenset({'Ti̇rami̇su', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Arnavut Usulü Tavuk Ci̇ğeri̇'}),"frozenset({'Ti̇rami̇su', 'Ezogeli̇n Çorbasi', 'Salçali Bulgur Pi̇lavi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Ti̇rami̇su'}),"frozenset({'Salçali Bulgur Pi̇lavi', 'Ezogeli̇n Çorbasi', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Ezogeli̇n Çorbasi'}),"frozenset({'Ti̇rami̇su', 'Salçali Bulgur Pi̇lavi', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Salçali Bulgur Pi̇lavi'}),"frozenset({'Ti̇rami̇su', 'Ezogeli̇n Çorbasi', 'Arnavut Usulü Tavuk Ci̇ğeri̇'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Etli̇ Nohut', 'Cacik'})",frozenset({'Düğün Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Etli̇ Nohut', 'Düğün Çorbasi'})",frozenset({'Cacik'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Cacik', 'Düğün Çorbasi'})",frozenset({'Etli̇ Nohut'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Etli̇ Nohut', 'Cacik', 'Düğün Çorbasi'})",frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Etli̇ Nohut'})","frozenset({'Cacik', 'Düğün Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Cacik'})","frozenset({'Etli̇ Nohut', 'Düğün Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Düğün Çorbasi'})","frozenset({'Etli̇ Nohut', 'Cacik'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Etli̇ Nohut', 'Cacik'})","frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Düğün Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Etli̇ Nohut', 'Düğün Çorbasi'})","frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Cacik'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Cacik', 'Düğün Çorbasi'})","frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Etli̇ Nohut'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),"frozenset({'Etli̇ Nohut', 'Cacik', 'Düğün Çorbasi'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Etli̇ Nohut'}),"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Cacik', 'Düğün Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Cacik'}),"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Etli̇ Nohut', 'Düğün Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Düğün Çorbasi'}),"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Etli̇ Nohut', 'Cacik'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Etli̇ Kuru Fasulye', 'Turşu'})",frozenset({'Ezogeli̇n Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Etli̇ Kuru Fasulye', 'Ezogeli̇n Çorbasi'})",frozenset({'Turşu'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Turşu', 'Ezogeli̇n Çorbasi'})",frozenset({'Etli̇ Kuru Fasulye'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Etli̇ Kuru Fasulye', 'Turşu', 'Ezogeli̇n Çorbasi'})",frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Etli̇ Kuru Fasulye'})","frozenset({'Turşu', 'Ezogeli̇n Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Turşu'})","frozenset({'Etli̇ Kuru Fasulye', 'Ezogeli̇n Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Ezogeli̇n Çorbasi'})","frozenset({'Etli̇ Kuru Fasulye', 'Turşu'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Etli̇ Kuru Fasulye', 'Turşu'})","frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Ezogeli̇n Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Etli̇ Kuru Fasulye', 'Ezogeli̇n Çorbasi'})","frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Turşu'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Turşu', 'Ezogeli̇n Çorbasi'})","frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Etli̇ Kuru Fasulye'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),"frozenset({'Etli̇ Kuru Fasulye', 'Turşu', 'Ezogeli̇n Çorbasi'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Etli̇ Kuru Fasulye'}),"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Turşu', 'Ezogeli̇n Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Turşu'}),"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Etli̇ Kuru Fasulye', 'Ezogeli̇n Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Ezogeli̇n Çorbasi'}),"frozenset({'Arpa Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi', 'Etli̇ Kuru Fasulye', 'Turşu'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-"frozenset({'Köylü Çorba', 'Ayran', 'Tavuk Döner&Patates'})",frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Köylü Çorba', 'Ayran', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",frozenset({'Tavuk Döner&Patates'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Köylü Çorba', 'Tavuk Döner&Patates', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",frozenset({'Ayran'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Ayran', 'Tavuk Döner&Patates', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",frozenset({'Köylü Çorba'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Köylü Çorba', 'Ayran'})","frozenset({'Tavuk Döner&Patates', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Köylü Çorba', 'Tavuk Döner&Patates'})","frozenset({'Ayran', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Köylü Çorba', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})","frozenset({'Ayran', 'Tavuk Döner&Patates'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Ayran', 'Tavuk Döner&Patates'})","frozenset({'Köylü Çorba', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Ayran', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})","frozenset({'Köylü Çorba', 'Tavuk Döner&Patates'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tavuk Döner&Patates', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})","frozenset({'Köylü Çorba', 'Ayran'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Köylü Çorba'}),"frozenset({'Ayran', 'Tavuk Döner&Patates', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Ayran'}),"frozenset({'Köylü Çorba', 'Tavuk Döner&Patates', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Tavuk Döner&Patates'}),"frozenset({'Köylü Çorba', 'Ayran', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),"frozenset({'Köylü Çorba', 'Ayran', 'Tavuk Döner&Patates'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-"frozenset({'Ayran', 'Şi̇ni̇tzel&Patates Kizartmasi', 'Makarna'})",frozenset({'Tarhana Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tarhana Çorbasi', 'Ayran', 'Makarna'})",frozenset({'Şi̇ni̇tzel&Patates Kizartmasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Ayran', 'Şi̇ni̇tzel&Patates Kizartmasi', 'Tarhana Çorbasi'})",frozenset({'Makarna'}),0.1,0.3,0.1,1.0,3.3333333333333335,1.0,0.07,inf,0.7777777777777778,0.3333333333333333,1.0,0.6666666666666667
-"frozenset({'Tarhana Çorbasi', 'Şi̇ni̇tzel&Patates Kizartmasi', 'Makarna'})",frozenset({'Ayran'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Ayran', 'Makarna'})","frozenset({'Şi̇ni̇tzel&Patates Kizartmasi', 'Tarhana Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Ayran', 'Şi̇ni̇tzel&Patates Kizartmasi'})","frozenset({'Tarhana Çorbasi', 'Makarna'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Ayran', 'Tarhana Çorbasi'})","frozenset({'Şi̇ni̇tzel&Patates Kizartmasi', 'Makarna'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Şi̇ni̇tzel&Patates Kizartmasi', 'Makarna'})","frozenset({'Ayran', 'Tarhana Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tarhana Çorbasi', 'Makarna'})","frozenset({'Ayran', 'Şi̇ni̇tzel&Patates Kizartmasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Şi̇ni̇tzel&Patates Kizartmasi', 'Tarhana Çorbasi'})","frozenset({'Ayran', 'Makarna'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Ayran'}),"frozenset({'Tarhana Çorbasi', 'Şi̇ni̇tzel&Patates Kizartmasi', 'Makarna'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Makarna'}),"frozenset({'Ayran', 'Şi̇ni̇tzel&Patates Kizartmasi', 'Tarhana Çorbasi'})",0.3,0.1,0.1,0.33333333333333337,3.3333333333333335,1.0,0.07,1.35,1.0000000000000002,0.3333333333333333,0.2592592592592593,0.6666666666666667
-frozenset({'Şi̇ni̇tzel&Patates Kizartmasi'}),"frozenset({'Tarhana Çorbasi', 'Ayran', 'Makarna'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tarhana Çorbasi'}),"frozenset({'Ayran', 'Şi̇ni̇tzel&Patates Kizartmasi', 'Makarna'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tavuk Sote', 'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Peyni̇r Tatlisi'})",frozenset({'Domates Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tavuk Sote', 'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Domates Çorbasi'})",frozenset({'Peyni̇r Tatlisi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tavuk Sote', 'Domates Çorbasi', 'Peyni̇r Tatlisi'})",frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Domates Çorbasi', 'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Peyni̇r Tatlisi'})",frozenset({'Tavuk Sote'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tavuk Sote', 'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'})","frozenset({'Domates Çorbasi', 'Peyni̇r Tatlisi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tavuk Sote', 'Peyni̇r Tatlisi'})","frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Domates Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tavuk Sote', 'Domates Çorbasi'})","frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Peyni̇r Tatlisi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Peyni̇r Tatlisi'})","frozenset({'Tavuk Sote', 'Domates Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Domates Çorbasi'})","frozenset({'Tavuk Sote', 'Peyni̇r Tatlisi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Domates Çorbasi', 'Peyni̇r Tatlisi'})","frozenset({'Tavuk Sote', 'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tavuk Sote'}),"frozenset({'Domates Çorbasi', 'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Peyni̇r Tatlisi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),"frozenset({'Tavuk Sote', 'Domates Çorbasi', 'Peyni̇r Tatlisi'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Peyni̇r Tatlisi'}),"frozenset({'Tavuk Sote', 'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Domates Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Domates Çorbasi'}),"frozenset({'Tavuk Sote', 'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Peyni̇r Tatlisi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Patlican Musakka', 'Kremali Sebze Çorbasi', 'Mor Sultan'})",frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Patlican Musakka', 'Nohutlu Pi̇ri̇nç Pi̇lavi', 'Mor Sultan'})",frozenset({'Kremali Sebze Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Patlican Musakka', 'Kremali Sebze Çorbasi', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",frozenset({'Mor Sultan'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Kremali Sebze Çorbasi', 'Nohutlu Pi̇ri̇nç Pi̇lavi', 'Mor Sultan'})",frozenset({'Patlican Musakka'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Patlican Musakka', 'Mor Sultan'})","frozenset({'Kremali Sebze Çorbasi', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Patlican Musakka', 'Kremali Sebze Çorbasi'})","frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi', 'Mor Sultan'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Patlican Musakka', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})","frozenset({'Kremali Sebze Çorbasi', 'Mor Sultan'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Kremali Sebze Çorbasi', 'Mor Sultan'})","frozenset({'Patlican Musakka', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi', 'Mor Sultan'})","frozenset({'Patlican Musakka', 'Kremali Sebze Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Kremali Sebze Çorbasi', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})","frozenset({'Patlican Musakka', 'Mor Sultan'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Patlican Musakka'}),"frozenset({'Kremali Sebze Çorbasi', 'Nohutlu Pi̇ri̇nç Pi̇lavi', 'Mor Sultan'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Mor Sultan'}),"frozenset({'Patlican Musakka', 'Kremali Sebze Çorbasi', 'Nohutlu Pi̇ri̇nç Pi̇lavi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Kremali Sebze Çorbasi'}),"frozenset({'Patlican Musakka', 'Nohutlu Pi̇ri̇nç Pi̇lavi', 'Mor Sultan'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),"frozenset({'Patlican Musakka', 'Kremali Sebze Çorbasi', 'Mor Sultan'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-"frozenset({'Merci̇mek Çorbasi', 'Mevsi̇m Salata', 'Makarna'})",frozenset({'Mi̇sket Köfte&Püre'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Merci̇mek Çorbasi', 'Mevsi̇m Salata', 'Mi̇sket Köfte&Püre'})",frozenset({'Makarna'}),0.1,0.3,0.1,1.0,3.3333333333333335,1.0,0.07,inf,0.7777777777777778,0.3333333333333333,1.0,0.6666666666666667
-"frozenset({'Merci̇mek Çorbasi', 'Makarna', 'Mi̇sket Köfte&Püre'})",frozenset({'Mevsi̇m Salata'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Mevsi̇m Salata', 'Makarna', 'Mi̇sket Köfte&Püre'})",frozenset({'Merci̇mek Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Merci̇mek Çorbasi', 'Mevsi̇m Salata'})","frozenset({'Makarna', 'Mi̇sket Köfte&Püre'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Merci̇mek Çorbasi', 'Makarna'})","frozenset({'Mevsi̇m Salata', 'Mi̇sket Köfte&Püre'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Merci̇mek Çorbasi', 'Mi̇sket Köfte&Püre'})","frozenset({'Mevsi̇m Salata', 'Makarna'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Mevsi̇m Salata', 'Makarna'})","frozenset({'Merci̇mek Çorbasi', 'Mi̇sket Köfte&Püre'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Mevsi̇m Salata', 'Mi̇sket Köfte&Püre'})","frozenset({'Merci̇mek Çorbasi', 'Makarna'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Makarna', 'Mi̇sket Köfte&Püre'})","frozenset({'Merci̇mek Çorbasi', 'Mevsi̇m Salata'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Merci̇mek Çorbasi'}),"frozenset({'Mevsi̇m Salata', 'Makarna', 'Mi̇sket Köfte&Püre'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Mevsi̇m Salata'}),"frozenset({'Merci̇mek Çorbasi', 'Makarna', 'Mi̇sket Köfte&Püre'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Makarna'}),"frozenset({'Merci̇mek Çorbasi', 'Mevsi̇m Salata', 'Mi̇sket Köfte&Püre'})",0.3,0.1,0.1,0.33333333333333337,3.3333333333333335,1.0,0.07,1.35,1.0000000000000002,0.3333333333333333,0.2592592592592593,0.6666666666666667
-frozenset({'Mi̇sket Köfte&Püre'}),"frozenset({'Merci̇mek Çorbasi', 'Mevsi̇m Salata', 'Makarna'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Yayla Çorbasi', 'Meyve', 'Tavuk Güveç'})",frozenset({'Makarna'}),0.1,0.3,0.1,1.0,3.3333333333333335,1.0,0.07,inf,0.7777777777777778,0.3333333333333333,1.0,0.6666666666666667
-"frozenset({'Yayla Çorbasi', 'Makarna', 'Tavuk Güveç'})",frozenset({'Meyve'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Meyve', 'Makarna', 'Tavuk Güveç'})",frozenset({'Yayla Çorbasi'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Yayla Çorbasi', 'Meyve', 'Makarna'})",frozenset({'Tavuk Güveç'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Yayla Çorbasi', 'Tavuk Güveç'})","frozenset({'Meyve', 'Makarna'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Meyve', 'Tavuk Güveç'})","frozenset({'Yayla Çorbasi', 'Makarna'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Makarna', 'Tavuk Güveç'})","frozenset({'Yayla Çorbasi', 'Meyve'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Yayla Çorbasi', 'Meyve'})","frozenset({'Makarna', 'Tavuk Güveç'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Yayla Çorbasi', 'Makarna'})","frozenset({'Meyve', 'Tavuk Güveç'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Meyve', 'Makarna'})","frozenset({'Yayla Çorbasi', 'Tavuk Güveç'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tavuk Güveç'}),"frozenset({'Yayla Çorbasi', 'Meyve', 'Makarna'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Yayla Çorbasi'}),"frozenset({'Meyve', 'Makarna', 'Tavuk Güveç'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Meyve'}),"frozenset({'Yayla Çorbasi', 'Makarna', 'Tavuk Güveç'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Makarna'}),"frozenset({'Yayla Çorbasi', 'Meyve', 'Tavuk Güveç'})",0.3,0.1,0.1,0.33333333333333337,3.3333333333333335,1.0,0.07,1.35,1.0000000000000002,0.3333333333333333,0.2592592592592593,0.6666666666666667
-"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Rosto Köfte-Püre', 'Merci̇mek Çorbasi'})",frozenset({'Supangle'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Rosto Köfte-Püre', 'Supangle'})",frozenset({'Merci̇mek Çorbasi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Merci̇mek Çorbasi', 'Supangle'})",frozenset({'Rosto Köfte-Püre'}),0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Rosto Köfte-Püre', 'Merci̇mek Çorbasi', 'Supangle'})",frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),0.1,0.2,0.1,1.0,5.0,1.0,0.08,inf,0.8888888888888888,0.49999999999999994,1.0,0.75
-"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Rosto Köfte-Püre'})","frozenset({'Merci̇mek Çorbasi', 'Supangle'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Merci̇mek Çorbasi'})","frozenset({'Rosto Köfte-Püre', 'Supangle'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Supangle'})","frozenset({'Rosto Köfte-Püre', 'Merci̇mek Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Rosto Köfte-Püre', 'Merci̇mek Çorbasi'})","frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Supangle'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Rosto Köfte-Püre', 'Supangle'})","frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Merci̇mek Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-"frozenset({'Merci̇mek Çorbasi', 'Supangle'})","frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Rosto Köfte-Püre'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi'}),"frozenset({'Rosto Köfte-Püre', 'Merci̇mek Çorbasi', 'Supangle'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Rosto Köfte-Püre'}),"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Merci̇mek Çorbasi', 'Supangle'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
-frozenset({'Merci̇mek Çorbasi'}),"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Rosto Köfte-Püre', 'Supangle'})",0.2,0.1,0.1,0.5,5.0,1.0,0.08,1.8,0.9999999999999998,0.49999999999999994,0.4444444444444445,0.75
-frozenset({'Supangle'}),"frozenset({'Tel Şehri̇yeli̇ Bulgur Pi̇lavi', 'Rosto Köfte-Püre', 'Merci̇mek Çorbasi'})",0.1,0.1,0.1,1.0,10.0,1.0,0.09,inf,0.9999999999999999,1.0,1.0,1.0
+frozenset({'Komposto'}),frozenset({'Bi̇ber Dolmasi&Yoğurt'}),0.014285714285714285,0.02040816326530612,0.012244897959183673,0.8571428571428571,42.0,1.0,0.0119533527696793,6.857142857142855,0.9903381642512077,0.5454545454545454,0.8541666666666666,0.7285714285714285
+"frozenset({'Komposto', 'Börek'})",frozenset({'Bi̇ber Dolmasi&Yoğurt'}),0.014285714285714285,0.02040816326530612,0.012244897959183673,0.8571428571428571,42.0,1.0,0.0119533527696793,6.857142857142855,0.9903381642512077,0.5454545454545454,0.8541666666666666,0.7285714285714285
+frozenset({'Komposto'}),"frozenset({'Bi̇ber Dolmasi&Yoğurt', 'Börek'})",0.014285714285714285,0.02040816326530612,0.012244897959183673,0.8571428571428571,42.0,1.0,0.0119533527696793,6.857142857142855,0.9903381642512077,0.5454545454545454,0.8541666666666666,0.7285714285714285
+frozenset({'Bi̇ber Dolmasi&Yoğurt'}),frozenset({'Komposto'}),0.02040816326530612,0.014285714285714285,0.012244897959183673,0.6,42.0,1.0,0.0119533527696793,2.4642857142857144,0.9965277777777779,0.5454545454545454,0.5942028985507246,0.7285714285714285
+"frozenset({'Bi̇ber Dolmasi&Yoğurt', 'Börek'})",frozenset({'Komposto'}),0.02040816326530612,0.014285714285714285,0.012244897959183673,0.6,42.0,1.0,0.0119533527696793,2.4642857142857144,0.9965277777777779,0.5454545454545454,0.5942028985507246,0.7285714285714285
+frozenset({'Bi̇ber Dolmasi&Yoğurt'}),"frozenset({'Komposto', 'Börek'})",0.02040816326530612,0.014285714285714285,0.012244897959183673,0.6,42.0,1.0,0.0119533527696793,2.4642857142857144,0.9965277777777779,0.5454545454545454,0.5942028985507246,0.7285714285714285
+frozenset({'Bi̇ber Dolmasi&Yoğurt'}),frozenset({'Börek'}),0.02040816326530612,0.04081632653061224,0.02040816326530612,1.0,24.500000000000004,1.0,0.01957517700957934,inf,0.9791666666666666,0.4999999999999999,1.0,0.75
+frozenset({'Komposto'}),frozenset({'Börek'}),0.014285714285714285,0.04081632653061224,0.014285714285714285,1.0,24.500000000000004,1.0,0.01370262390670554,inf,0.9730848861283643,0.35000000000000003,1.0,0.675
+"frozenset({'Bi̇ber Dolmasi&Yoğurt', 'Komposto'})",frozenset({'Börek'}),0.012244897959183673,0.04081632653061224,0.012244897959183673,1.0,24.500000000000004,1.0,0.011745106205747605,inf,0.9710743801652892,0.3,1.0,0.65
+frozenset({'Börek'}),frozenset({'Bi̇ber Dolmasi&Yoğurt'}),0.04081632653061224,0.02040816326530612,0.02040816326530612,0.5,24.500000000000004,1.0,0.01957517700957934,1.9591836734693877,1.0,0.4999999999999999,0.4895833333333333,0.75
+frozenset({'Börek'}),frozenset({'Komposto'}),0.04081632653061224,0.014285714285714285,0.014285714285714285,0.35000000000000003,24.500000000000004,1.0,0.01370262390670554,1.5164835164835169,1.0000000000000002,0.35000000000000003,0.34057971014492755,0.675
+frozenset({'Börek'}),"frozenset({'Bi̇ber Dolmasi&Yoğurt', 'Komposto'})",0.04081632653061224,0.012244897959183673,0.012244897959183673,0.3,24.5,1.0,0.011745106205747605,1.4110787172011663,1.0,0.3,0.2913223140495868,0.65
+"frozenset({'Etli̇ Kuru Fasulye', 'Tavuk Suyu Çorbası'})",frozenset({'Turşu'}),0.0163265306122449,0.04285714285714286,0.014285714285714285,0.8749999999999999,20.416666666666664,1.0,0.01358600583090379,7.65714285714285,0.966804979253112,0.3181818181818181,0.8694029850746268,0.6041666666666666
+frozenset({'Turşu'}),"frozenset({'Etli̇ Kuru Fasulye', 'Tavuk Suyu Çorbası'})",0.04285714285714286,0.0163265306122449,0.014285714285714285,0.3333333333333333,20.416666666666664,1.0,0.01358600583090379,1.4755102040816326,0.9936034115138592,0.3181818181818181,0.322268326417704,0.6041666666666666
+frozenset({'Turşu'}),"frozenset({'Tavuk Suyu Çorbası', 'Pi̇ri̇nç Pi̇lavi'})",0.04285714285714286,0.026530612244897958,0.02040816326530612,0.47619047619047616,17.94871794871795,1.0,0.019271137026239067,1.8584415584415583,0.9865671641791044,0.4166666666666666,0.46191474493361284,0.6227106227106227
+"frozenset({'Tavuk Suyu Çorbası', 'Pi̇ri̇nç Pi̇lavi'})",frozenset({'Turşu'}),0.026530612244897958,0.04285714285714286,0.02040816326530612,0.7692307692307692,17.948717948717945,1.0,0.019271137026239067,4.147619047619046,0.970020964360587,0.4166666666666666,0.758897818599311,0.6227106227106227
+"frozenset({'Turşu', 'Tavuk Suyu Çorbası'})",frozenset({'Etli̇ Kuru Fasulye'}),0.026530612244897958,0.0326530612244898,0.014285714285714285,0.5384615384615384,16.490384615384613,1.0,0.013419408579758433,2.095918367346939,0.9649595687331536,0.3181818181818181,0.522882181110029,0.48798076923076916
+frozenset({'Etli̇ Kuru Fasulye'}),"frozenset({'Turşu', 'Tavuk Suyu Çorbası'})",0.0326530612244898,0.026530612244897958,0.014285714285714285,0.43749999999999994,16.490384615384613,1.0,0.013419408579758433,1.7306122448979593,0.9710669077757684,0.3181818181818181,0.42216981132075465,0.48798076923076916
+"frozenset({'Etli̇ Kuru Fasulye', 'Pi̇ri̇nç Pi̇lavi'})",frozenset({'Turşu'}),0.02040816326530612,0.04285714285714286,0.014285714285714285,0.7000000000000001,16.333333333333336,1.0,0.013411078717201166,3.190476190476191,0.9583333333333334,0.2916666666666667,0.6865671641791046,0.5166666666666667
+frozenset({'Turşu'}),"frozenset({'Etli̇ Kuru Fasulye', 'Pi̇ri̇nç Pi̇lavi'})",0.04285714285714286,0.02040816326530612,0.014285714285714285,0.3333333333333333,16.333333333333332,1.0,0.013411078717201166,1.4693877551020407,0.9808102345415778,0.2916666666666667,0.3194444444444444,0.5166666666666667
+frozenset({'Etli̇ Kuru Fasulye'}),frozenset({'Turşu'}),0.0326530612244898,0.04285714285714286,0.02040816326530612,0.6249999999999999,14.58333333333333,1.0,0.01900874635568513,2.5523809523809518,0.9628691983122362,0.3703703703703703,0.6082089552238805,0.550595238095238
+frozenset({'Turşu'}),frozenset({'Etli̇ Kuru Fasulye'}),0.04285714285714286,0.0326530612244898,0.02040816326530612,0.47619047619047616,14.58333333333333,1.0,0.01900874635568513,1.8467532467532468,0.9731343283582089,0.3703703703703703,0.4585091420534458,0.550595238095238
+"frozenset({'Turşu', 'Pi̇ri̇nç Pi̇lavi'})",frozenset({'Etli̇ Kuru Fasulye'}),0.0326530612244898,0.0326530612244898,0.014285714285714285,0.43749999999999994,13.398437499999996,1.0,0.013219491878384006,1.7197278911564626,0.9566003616636528,0.27999999999999997,0.418512658227848,0.43749999999999994
+frozenset({'Etli̇ Kuru Fasulye'}),"frozenset({'Turşu', 'Pi̇ri̇nç Pi̇lavi'})",0.0326530612244898,0.0326530612244898,0.014285714285714285,0.43749999999999994,13.398437499999996,1.0,0.013219491878384006,1.7197278911564626,0.9566003616636528,0.27999999999999997,0.418512658227848,0.43749999999999994
+"frozenset({'Etli̇ Nohut', 'Pi̇ri̇nç Pi̇lavi'})",frozenset({'Turşu'}),0.024489795918367346,0.04285714285714286,0.012244897959183673,0.5,11.666666666666666,1.0,0.01119533527696793,1.9142857142857144,0.9372384937238495,0.2222222222222222,0.47761194029850745,0.39285714285714285
+frozenset({'Turşu'}),"frozenset({'Etli̇ Nohut', 'Pi̇ri̇nç Pi̇lavi'})",0.04285714285714286,0.024489795918367346,0.012244897959183673,0.2857142857142857,11.666666666666666,1.0,0.01119533527696793,1.3657142857142857,0.9552238805970149,0.2222222222222222,0.26778242677824265,0.39285714285714285
+frozenset({'Patlican Musakka'}),"frozenset({'Cacik', 'Pi̇ri̇nç Pi̇lavi'})",0.036734693877551024,0.03877551020408163,0.014285714285714285,0.38888888888888884,10.02923976608187,1.0,0.01286130778842149,1.57291280148423,0.9346246973365617,0.2333333333333333,0.36423684831328135,0.3786549707602339
+"frozenset({'Cacik', 'Pi̇ri̇nç Pi̇lavi'})",frozenset({'Patlican Musakka'}),0.03877551020408163,0.036734693877551024,0.014285714285714285,0.3684210526315789,10.02923976608187,1.0,0.01286130778842149,1.525170068027211,0.9366090385198665,0.2333333333333333,0.34433541480820695,0.3786549707602339
+"frozenset({'Patlican Musakka', 'Pi̇ri̇nç Pi̇lavi'})",frozenset({'Cacik'}),0.0163265306122449,0.09183673469387756,0.014285714285714285,0.8749999999999999,9.527777777777777,1.0,0.01278633902540608,7.2653061224489734,0.9098992294013041,0.15217391304347824,0.8623595505617976,0.5152777777777777
+frozenset({'Cacik'}),"frozenset({'Patlican Musakka', 'Pi̇ri̇nç Pi̇lavi'})",0.09183673469387756,0.0163265306122449,0.014285714285714285,0.15555555555555553,9.527777777777775,1.0,0.01278633902540608,1.164876476906552,0.985553772070626,0.15217391304347824,0.14153988012909172,0.5152777777777777
+"frozenset({'Etli̇ Kuru Fasulye', 'Turşu'})",frozenset({'Tavuk Suyu Çorbası'}),0.02040816326530612,0.07959183673469387,0.014285714285714285,0.7000000000000001,8.794871794871796,1.0,0.012661391087047063,3.0680272108843547,0.9047619047619048,0.16666666666666669,0.6740576496674059,0.4397435897435898
+frozenset({'Tavuk Suyu Çorbası'}),"frozenset({'Etli̇ Kuru Fasulye', 'Turşu'})",0.07959183673469387,0.02040816326530612,0.014285714285714285,0.1794871794871795,8.794871794871796,1.0,0.012661391087047063,1.1938775510204083,0.9629394995248653,0.16666666666666669,0.1623931623931624,0.4397435897435898
+frozenset({'Turşu'}),frozenset({'Etli̇ Nohut'}),0.04285714285714286,0.04693877551020408,0.0163265306122449,0.380952380952381,8.115942028985508,1.0,0.014314868804664725,1.5395604395604394,0.916044776119403,0.22222222222222227,0.3504639543183441,0.3643892339544514
+frozenset({'Etli̇ Nohut'}),frozenset({'Turşu'}),0.04693877551020408,0.04285714285714286,0.0163265306122449,0.3478260869565218,8.115942028985508,1.0,0.014314868804664725,1.4676190476190476,0.9199678800856531,0.22222222222222227,0.318624269954575,0.3643892339544514
+"frozenset({'Turşu', 'Pi̇ri̇nç Pi̇lavi'})",frozenset({'Etli̇ Nohut'}),0.0326530612244898,0.04693877551020408,0.012244897959183673,0.37499999999999994,7.9891304347826075,1.0,0.010712203248646397,1.5248979591836735,0.9043600562587903,0.18181818181818177,0.3442184154175588,0.3179347826086956
+frozenset({'Etli̇ Nohut'}),"frozenset({'Turşu', 'Pi̇ri̇nç Pi̇lavi'})",0.04693877551020408,0.0326530612244898,0.012244897959183673,0.2608695652173913,7.9891304347826075,1.0,0.010712203248646397,1.3087635054021611,0.9179157744468238,0.18181818181818177,0.23592001467620619,0.3179347826086956
+"frozenset({'Turşu', 'Pi̇ri̇nç Pi̇lavi'})",frozenset({'Tavuk Suyu Çorbası'}),0.0326530612244898,0.07959183673469387,0.02040816326530612,0.6249999999999999,7.852564102564101,1.0,0.017809246147438566,2.4544217687074825,0.9021097046413501,0.22222222222222218,0.5925720620842571,0.44070512820512814
+frozenset({'Tavuk Suyu Çorbası'}),"frozenset({'Turşu', 'Pi̇ri̇nç Pi̇lavi'})",0.07959183673469387,0.0326530612244898,0.02040816326530612,0.2564102564102564,7.852564102564101,1.0,0.017809246147438566,1.3009148486981,0.9481152993348115,0.22222222222222218,0.23131018067726924,0.44070512820512814
+frozenset({'Turşu'}),frozenset({'Tavuk Suyu Çorbası'}),0.04285714285714286,0.07959183673469387,0.026530612244897958,0.6190476190476191,7.777777777777779,1.0,0.023119533527696794,2.4160714285714286,0.9104477611940298,0.2765957446808511,0.5861049519586106,0.47619047619047616
+frozenset({'Tavuk Suyu Çorbası'}),frozenset({'Turşu'}),0.07959183673469387,0.04285714285714286,0.026530612244897958,0.3333333333333333,7.777777777777778,1.0,0.023119533527696794,1.4357142857142857,0.9467849223946785,0.2765957446808511,0.30348258706467657,0.47619047619047616
+frozenset({'Etli̇ Nohut'}),frozenset({'Tel Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),0.04693877551020408,0.036734693877551024,0.012244897959183673,0.2608695652173913,7.101449275362318,1.0,0.010520616409829237,1.3032412965186075,0.9014989293361885,0.1714285714285714,0.23268238761974944,0.2971014492753623
+frozenset({'Tel Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),frozenset({'Etli̇ Nohut'}),0.036734693877551024,0.04693877551020408,0.012244897959183673,0.33333333333333326,7.1014492753623175,1.0,0.010520616409829237,1.4295918367346938,0.8919491525423728,0.1714285714285714,0.30049964311206273,0.2971014492753623
+frozenset({'Patlican Musakka'}),frozenset({'Cacik'}),0.036734693877551024,0.09183673469387756,0.022448979591836733,0.611111111111111,6.65432098765432,1.0,0.019075385256143274,2.335276967930029,0.8821263482280431,0.21153846153846148,0.5717852684144819,0.4277777777777777
+frozenset({'Cacik'}),frozenset({'Patlican Musakka'}),0.09183673469387756,0.036734693877551024,0.022448979591836733,0.2444444444444444,6.6543209876543195,1.0,0.019075385256143274,1.2749099639855943,0.9356486210418795,0.21153846153846148,0.21563088512241052,0.4277777777777777
+frozenset({'Etli̇ Kuru Fasulye'}),frozenset({'Tavuk Suyu Çorbası'}),0.0326530612244898,0.07959183673469387,0.0163265306122449,0.5,6.282051282051282,1.0,0.013727613494377344,1.8408163265306123,0.869198312236287,0.17021276595744683,0.45676274944567624,0.3525641025641026
+frozenset({'Tavuk Suyu Çorbası'}),frozenset({'Etli̇ Kuru Fasulye'}),0.07959183673469387,0.0326530612244898,0.0163265306122449,0.20512820512820515,6.282051282051282,1.0,0.013727613494377344,1.2169848584595129,0.9135254988913526,0.17021276595744683,0.17829708968949476,0.3525641025641026
+frozenset({'Tatli'}),frozenset({'Bulgur Pi̇lavi'}),0.022448979591836733,0.11224489795918367,0.014285714285714285,0.6363636363636364,5.669421487603306,1.0,0.011765930862140775,2.441326530612245,0.8425290784372205,0.11864406779661016,0.5903866248693834,0.38181818181818183
+frozenset({'Börek'}),frozenset({'Yoğurt'}),0.04081632653061224,0.061224489795918366,0.012244897959183673,0.3,4.9,1.0,0.009745939192003332,1.3411078717201168,0.8297872340425533,0.13636363636363635,0.2543478260869565,0.25
+frozenset({'Yoğurt'}),frozenset({'Börek'}),0.061224489795918366,0.04081632653061224,0.012244897959183673,0.19999999999999998,4.9,1.0,0.009745939192003332,1.1989795918367345,0.8478260869565217,0.13636363636363635,0.16595744680851063,0.25
+frozenset({'Gordon Bleu&Yeşi̇lli̇k'}),frozenset({'Ayran'}),0.012244897959183673,0.2163265306122449,0.012244897959183673,1.0,4.622641509433962,1.0,0.009596001665972511,inf,0.7933884297520661,0.056603773584905655,1.0,0.5283018867924528
+frozenset({'Tavuk Döner&Patates Kizartmasi'}),frozenset({'Ayran'}),0.0163265306122449,0.2163265306122449,0.0163265306122449,1.0,4.622641509433962,1.0,0.012794668887963349,inf,0.796680497925311,0.07547169811320754,1.0,0.5377358490566038
+frozenset({'Tavuk Döner&Salata'}),frozenset({'Ayran'}),0.022448979591836733,0.2163265306122449,0.02040816326530612,0.9090909090909091,4.202401372212693,1.0,0.015551853394418991,8.620408163265303,0.7795407098121087,0.09345794392523363,0.883996212121212,0.5017152658662093
+frozenset({'Tavuk Suyu Çorbası'}),frozenset({'Etli̇ Nohut'}),0.07959183673469387,0.04693877551020408,0.014285714285714285,0.1794871794871795,3.8238573021181717,1.0,0.010549770928779675,1.1615433673469389,0.8023439974659486,0.1272727272727273,0.13907648383023113,0.24191750278706797
+frozenset({'Etli̇ Nohut'}),frozenset({'Tavuk Suyu Çorbası'}),0.04693877551020408,0.07959183673469387,0.014285714285714285,0.3043478260869565,3.823857302118171,1.0,0.010549770928779675,1.3230867346938777,0.7748546956255736,0.1272727272727273,0.24419165140267998,0.24191750278706797
+frozenset({'Tavuk Suyu Çorbası'}),frozenset({'Börek'}),0.07959183673469387,0.04081632653061224,0.012244897959183673,0.15384615384615385,3.7692307692307696,1.0,0.008996251561849229,1.1335807050092763,0.7982261640798226,0.11320754716981131,0.11783960720130936,0.22692307692307692
+frozenset({'Börek'}),frozenset({'Tavuk Suyu Çorbası'}),0.04081632653061224,0.07959183673469387,0.012244897959183673,0.3,3.769230769230769,1.0,0.008996251561849229,1.3148688046647232,0.7659574468085106,0.11320754716981131,0.23946784922394676,0.22692307692307692
+frozenset({'İzmi̇r Köfte'}),frozenset({'Bulgur Pi̇lavi'}),0.0326530612244898,0.11224489795918367,0.012244897959183673,0.37499999999999994,3.3409090909090904,1.0,0.008579758433985838,1.420408163265306,0.7243319268635724,0.0923076923076923,0.2959770114942528,0.2420454545454545
+frozenset({'Etli̇ Nohut'}),frozenset({'Cacik'}),0.04693877551020408,0.09183673469387756,0.014285714285714285,0.3043478260869565,3.3140096618357484,1.0,0.009975010412328195,1.305484693877551,0.7326399510553686,0.11475409836065574,0.23400097703957007,0.229951690821256
+frozenset({'Cacik'}),frozenset({'Etli̇ Nohut'}),0.09183673469387756,0.04693877551020408,0.014285714285714285,0.15555555555555553,3.3140096618357484,1.0,0.009975010412328195,1.128625134264232,0.768860353130016,0.11475409836065574,0.11396621460861286,0.229951690821256
+"frozenset({'Turşu', 'Tavuk Suyu Çorbası'})",frozenset({'Pi̇ri̇nç Pi̇lavi'}),0.026530612244897958,0.2530612244897959,0.02040816326530612,0.7692307692307692,3.0397022332506203,1.0,0.013694294044148271,3.2367346938775503,0.6893081761006289,0.07874015748031497,0.691046658259773,0.4249379652605459
+frozenset({'Turşu'}),frozenset({'Pi̇ri̇nç Pi̇lavi'}),0.04285714285714286,0.2530612244897959,0.0326530612244898,0.761904761904762,3.0107526881720434,1.0,0.021807580174927118,3.1371428571428583,0.6977611940298508,0.124031007751938,0.6812386156648451,0.44546850998463905
+"frozenset({'Turşu', 'Etli̇ Nohut'})",frozenset({'Pi̇ri̇nç Pi̇lavi'}),0.0163265306122449,0.2530612244897959,0.012244897959183673,0.7499999999999999,2.9637096774193545,1.0,0.008113286130778842,2.9877551020408153,0.6735822959889349,0.04761904761904761,0.6653005464480872,0.3991935483870967
+frozenset({'Yoğurt'}),frozenset({'Tavuk Suyu Çorbası'}),0.061224489795918366,0.07959183673469387,0.014285714285714285,0.23333333333333334,2.931623931623932,1.0,0.00941274468971262,1.2005323868677908,0.7018633540372671,0.11290322580645162,0.1670362158167036,0.2064102564102564
+frozenset({'Tavuk Suyu Çorbası'}),frozenset({'Yoğurt'}),0.07959183673469387,0.061224489795918366,0.014285714285714285,0.1794871794871795,2.931623931623932,1.0,0.00941274468971262,1.1441326530612246,0.7158694963573012,0.11290322580645162,0.12597547380156077,0.2064102564102564
+"frozenset({'Etli̇ Kuru Fasulye', 'Turşu'})",frozenset({'Pi̇ri̇nç Pi̇lavi'}),0.02040816326530612,0.2530612244897959,0.014285714285714285,0.7000000000000001,2.766129032258065,1.0,0.009121199500208246,2.489795918367348,0.6517857142857143,0.05511811023622047,0.598360655737705,0.37822580645161297
+frozenset({'Soslu Makarna'}),frozenset({'Merci̇mek Çorbası'}),0.04693877551020408,0.11632653061224489,0.014285714285714285,0.3043478260869565,2.616323417238749,1.0,0.00882548937942524,1.270280612244898,0.6482104619149588,0.09589041095890412,0.21277236670348423,0.21357742181540806
+frozenset({'Tarhana Çorbasi'}),frozenset({'Meyve'}),0.04285714285714286,0.11020408163265306,0.012244897959183673,0.2857142857142857,2.5925925925925926,1.0,0.0075218658892128275,1.2457142857142858,0.6417910447761194,0.08695652173913043,0.19724770642201833,0.1984126984126984
+"frozenset({'Patlican Musakka', 'Cacik'})",frozenset({'Pi̇ri̇nç Pi̇lavi'}),0.022448979591836733,0.2530612244897959,0.014285714285714285,0.6363636363636364,2.5146627565982405,1.0,0.008604748021657643,2.0540816326530615,0.6161646286907249,0.05468750000000001,0.513164431197218,0.3464076246334311
+frozenset({'Etli̇ Kuru Fasulye'}),frozenset({'Pi̇ri̇nç Pi̇lavi'}),0.0326530612244898,0.2530612244897959,0.02040816326530612,0.6249999999999999,2.4697580645161286,1.0,0.012144939608496459,1.9918367346938772,0.6151898734177215,0.07692307692307693,0.49795081967213095,0.35282258064516125
+"frozenset({'Ezogeli̇n Çorbası', 'Pi̇ri̇nç Pi̇lavi'})",frozenset({'Ayran'}),0.03469387755102041,0.2163265306122449,0.018367346938775512,0.5294117647058824,2.4472807991120975,1.0,0.01086214077467722,1.6653061224489796,0.6126380079868452,0.07894736842105263,0.3995098039215686,0.3071587125416204
+frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),frozenset({'Ayran'}),0.06326530612244897,0.2163265306122449,0.0326530612244898,0.5161290322580646,2.38587948874011,1.0,0.018967097042898798,1.6195918367346942,0.6200980392156864,0.1322314049586777,0.38256048387096786,0.33353621424223984
+frozenset({'Ayran'}),frozenset({'Nohutlu Pi̇ri̇nç Pi̇lavi'}),0.2163265306122449,0.06326530612244897,0.0326530612244898,0.1509433962264151,2.38587948874011,1.0,0.018967097042898798,1.1032653061224489,0.7412109375000002,0.1322314049586777,0.09359970403255642,0.33353621424223984
+frozenset({'Domates Çorbası'}),frozenset({'Makarna'}),0.061224489795918366,0.14081632653061224,0.02040816326530612,0.3333333333333333,2.367149758454106,1.0,0.011786755518533943,1.2887755102040814,0.6152173913043478,0.11235955056179775,0.22406967537608866,0.2391304347826087
+frozenset({'Kemalpaşa Tatlisi'}),frozenset({'Makarna'}),0.036734693877551024,0.14081632653061224,0.012244897959183673,0.33333333333333326,2.3671497584541057,1.0,0.007072053311120366,1.2887755102040814,0.5995762711864406,0.07407407407407408,0.2240696753760886,0.21014492753623185
+"frozenset({'Ezogeli̇n Çorbasi', 'Pi̇ri̇nç Pi̇lavi'})",frozenset({'Ayran'}),0.024489795918367346,0.2163265306122449,0.012244897959183673,0.5,2.311320754716981,1.0,0.006947105372761349,1.5673469387755101,0.5815899581589958,0.05357142857142857,0.36197916666666663,0.2783018867924528
+frozenset({'Meyve'}),frozenset({'Makarna'}),0.11020408163265306,0.14081632653061224,0.03469387755102041,0.3148148148148148,2.2356414385399894,1.0,0.019175343606830486,1.2539437396580255,0.6211548839719374,0.16037735849056603,0.2025160552476467,0.2805958132045089
+frozenset({'Makarna'}),frozenset({'Meyve'}),0.14081632653061224,0.11020408163265306,0.03469387755102041,0.2463768115942029,2.2356414385399894,1.0,0.019175343606830486,1.180690737833595,0.6432862931395836,0.16037735849056603,0.153038159819173,0.2805958132045089
+"frozenset({'Ezogeli̇n Çorbasi', 'Ayran'})",frozenset({'Pi̇ri̇nç Pi̇lavi'}),0.022448979591836733,0.2530612244897959,0.012244897959183673,0.5454545454545454,2.155425219941349,1.0,0.006563931695127031,1.643265306122449,0.5483646485734169,0.046511627906976744,0.3914555389965225,0.29692082111436946
+frozenset({'Domates Çorbasi'}),frozenset({'Makarna'}),0.04897959183673469,0.14081632653061224,0.014285714285714285,0.2916666666666667,2.071256038647343,1.0,0.0073885880882965434,1.21296518607443,0.5438381361128143,0.08139534883720931,0.17557403008709424,0.19655797101449277
+frozenset({'Etli̇ Nohut'}),frozenset({'Pi̇ri̇nç Pi̇lavi'}),0.04693877551020408,0.2530612244897959,0.024489795918367346,0.5217391304347826,2.061711079943899,1.0,0.012611411911703457,1.5617810760667905,0.5403283369022128,0.08888888888888889,0.3597053932050368,0.30925666199158486
+frozenset({'Tel Şehri̇yeli̇ Pi̇ri̇nç Pi̇lavi'}),frozenset({'Ayran'}),0.036734693877551024,0.2163265306122449,0.0163265306122449,0.4444444444444444,2.0545073375262053,1.0,0.008379841732611411,1.410612244897959,0.5328389830508474,0.06896551724137931,0.2910879629629629,0.259958071278826
+"frozenset({'Merci̇mek Çorbası', 'Pi̇ri̇nç Pi̇lavi'})",frozenset({'Ayran'}),0.036734693877551024,0.2163265306122449,0.0163265306122449,0.4444444444444444,2.0545073375262053,1.0,0.008379841732611411,1.410612244897959,0.5328389830508474,0.06896551724137931,0.2910879629629629,0.259958071278826
+"frozenset({'Ayran', 'Pi̇ri̇nç Pi̇lavi'})",frozenset({'Ezogeli̇n Çorbası'}),0.07959183673469387,0.11428571428571428,0.018367346938775512,0.2307692307692308,2.0192307692307696,1.0,0.009271137026239069,1.1514285714285715,0.548410938654841,0.10465116279069768,0.13151364764267995,0.19574175824175827
+frozenset({'Ezogeli̇n Çorbası'}),"frozenset({'Ayran', 'Pi̇ri̇nç Pi̇lavi'})",0.11428571428571428,0.07959183673469387,0.018367346938775512,0.16071428571428573,2.0192307692307696,1.0,0.009271137026239069,1.0966565349544073,0.5698924731182797,0.10465116279069768,0.08813747228381376,0.19574175824175827
+frozenset({'Ezogeli̇n Çorbasi'}),"frozenset({'Ayran', 'Pi̇ri̇nç Pi̇lavi'})",0.07755102040816327,0.07959183673469387,0.012244897959183673,0.15789473684210525,1.9838056680161944,1.0,0.006072469804248229,1.0929846938775512,0.5376106194690266,0.08450704225352113,0.08507410432956003,0.15587044534412955
+"frozenset({'Ayran', 'Pi̇ri̇nç Pi̇lavi'})",frozenset({'Ezogeli̇n Çorbasi'}),0.07959183673469387,0.07755102040816327,0.012244897959183673,0.15384615384615385,1.9838056680161944,1.0,0.006072469804248229,1.0901669758812615,0.5388026607538803,0.08450704225352113,0.08270932607215795,0.15587044534412955
+frozenset({'Arpa Şehri̇ye Pi̇lavi'}),frozenset({'Ayran'}),0.03469387755102041,0.2163265306122449,0.014285714285714285,0.4117647058823529,1.9034406215316313,1.0,0.006780508121615993,1.3322448979591837,0.4916943521594684,0.06034482758620689,0.24938725490196076,0.23890122086570476
+frozenset({'Mevsi̇m Salata'}),frozenset({'Makarna'}),0.09183673469387756,0.14081632653061224,0.024489795918367346,0.26666666666666666,1.893719806763285,1.0,0.011557684298209078,1.1716141001855287,0.5196629213483146,0.1176470588235294,0.14647664291369755,0.22028985507246376
+frozenset({'Makarna'}),frozenset({'Mevsi̇m Salata'}),0.14081632653061224,0.09183673469387756,0.024489795918367346,0.17391304347826086,1.8937198067632848,1.0,0.011557684298209078,1.0993555316863588,0.5492874109263658,0.1176470588235294,0.09037616023448948,0.22028985507246376
+frozenset({'Köylü Çorbası'}),frozenset({'Ayran'}),0.030612244897959183,0.2163265306122449,0.012244897959183673,0.39999999999999997,1.8490566037735847,1.0,0.005622657226155767,1.3061224489795915,0.47368421052631576,0.05217391304347826,0.23437499999999994,0.2283018867924528
+"frozenset({'Ayran', 'Pi̇ri̇nç Pi̇lavi'})",frozenset({'Merci̇mek Çorbası'}),0.07959183673469387,0.11632653061224489,0.0163265306122449,0.20512820512820515,1.7633828160143952,1.0,0.007067888379841736,1.1117182356813695,0.47034368070953453,0.09090909090909093,0.10049150233907743,0.1727395411605938
+frozenset({'Patlican Musakka'}),frozenset({'Pi̇ri̇nç Pi̇lavi'}),0.036734693877551024,0.2530612244897959,0.0163265306122449,0.4444444444444444,1.756272401433692,1.0,0.007030403998334029,1.3444897959183675,0.44703389830508483,0.05970149253731345,0.25622343655130536,0.25448028673835127
+"frozenset({'Merci̇mek Çorbası', 'Ayran'})",frozenset({'Pi̇ri̇nç Pi̇lavi'}),0.036734693877551024,0.2530612244897959,0.0163265306122449,0.4444444444444444,1.756272401433692,1.0,0.007030403998334029,1.3444897959183675,0.44703389830508483,0.05970149253731345,0.25622343655130536,0.25448028673835127
+frozenset({'Ezogeli̇n Çorbası'}),frozenset({'Ayran'}),0.11428571428571428,0.2163265306122449,0.04285714285714286,0.375,1.7334905660377358,1.0,0.01813411078717201,1.253877551020408,0.47772657450076805,0.14893617021276595,0.20247395833333331,0.2865566037735849
+frozenset({'Ayran'}),frozenset({'Ezogeli̇n Çorbası'}),0.2163265306122449,0.11428571428571428,0.04285714285714286,0.1981132075471698,1.7334905660377358,1.0,0.01813411078717201,1.1045378151260503,0.5399305555555556,0.14893617021276595,0.09464394400486913,0.2865566037735849
+frozenset({'Merci̇mek Çorbasi'}),frozenset({'Cacik'}),0.08979591836734693,0.09183673469387756,0.014285714285714285,0.1590909090909091,1.7323232323232323,1.0,0.006039150354019158,1.0799779371207943,0.4644458680333119,0.08536585365853658,0.07405515832482124,0.1573232323232323
+frozenset({'Cacik'}),frozenset({'Merci̇mek Çorbasi'}),0.09183673469387756,0.08979591836734693,0.014285714285714285,0.15555555555555553,1.732323232323232,1.0,0.006039150354019158,1.0778732545649838,0.46548956661316204,0.08536585365853658,0.07224713502740406,0.1573232323232323
+"frozenset({'Ayran', 'Ezogeli̇n Çorbası'})",frozenset({'Pi̇ri̇nç Pi̇lavi'}),0.04285714285714286,0.2530612244897959,0.018367346938775512,0.4285714285714286,1.6935483870967745,1.0,0.007521865889212831,1.3071428571428574,0.42786069651741304,0.0661764705882353,0.23497267759562845,0.2505760368663595
+frozenset({'Cacik'}),frozenset({'Pi̇ri̇nç Pi̇lavi'}),0.09183673469387756,0.2530612244897959,0.03877551020408163,0.4222222222222222,1.6684587813620073,1.0,0.015535193669304458,1.2927786499215073,0.4411590774689533,0.12666666666666668,0.22647237401335762,0.2877240143369176
+frozenset({'Pi̇ri̇nç Pi̇lavi'}),frozenset({'Cacik'}),0.2530612244897959,0.09183673469387756,0.03877551020408163,0.1532258064516129,1.668458781362007,1.0,0.015535193669304458,1.072497570456754,0.5363819384526891,0.12666666666666668,0.06759695541862994,0.2877240143369176
+frozenset({'Ezogeli̇n Çorbasi'}),frozenset({'Bulgur Pi̇lavi'}),0.07755102040816327,0.11224489795918367,0.014285714285714285,0.18421052631578946,1.6411483253588517,1.0,0.005581007913369429,1.088215931533904,0.4235145385587864,0.08139534883720931,0.08106473079249847,0.15574162679425835
+frozenset({'Ayran'}),frozenset({'Merci̇mek Çorbası'}),0.2163265306122449,0.11632653061224489,0.036734693877551024,0.169811320754717,1.4597815292949357,1.0,0.011570179092044986,1.0644248608534324,0.4019097222222224,0.12413793103448277,0.0605255130942525,0.24280039721946378
+frozenset({'Merci̇mek Çorbası'}),frozenset({'Ayran'}),0.11632653061224489,0.2163265306122449,0.036734693877551024,0.31578947368421056,1.4597815292949354,1.0,0.011570179092044986,1.1453689167974883,0.3564280215550424,0.12413793103448277,0.12691885964912283,0.24280039721946378
+frozenset({'Ayran'}),frozenset({'Pi̇ri̇nç Pi̇lavi'}),0.2163265306122449,0.2530612244897959,0.07959183673469387,0.36792452830188677,1.4538953134510042,1.0,0.024847980008329863,1.1817240328967409,0.3983707264957265,0.2041884816753927,0.1537787400762965,0.3412203286670724
+frozenset({'Pi̇ri̇nç Pi̇lavi'}),frozenset({'Ayran'}),0.2530612244897959,0.2163265306122449,0.07959183673469387,0.31451612903225806,1.4538953134510042,1.0,0.024847980008329863,1.1432412965186074,0.4179627294381393,0.2041884816753927,0.12529401881720428,0.3412203286670724
+frozenset({'Merci̇mek Çorbasi'}),frozenset({'Makarna'}),0.08979591836734693,0.14081632653061224,0.018367346938775512,0.20454545454545459,1.4525691699604746,1.0,0.005722615576842985,1.0801166180758017,0.3423019431988043,0.08653846153846155,0.07417404448283313,0.16749011857707513
+frozenset({'Ezogeli̇n Çorbasi'}),frozenset({'Ayran'}),0.07755102040816327,0.2163265306122449,0.022448979591836733,0.28947368421052627,1.3381330685203572,1.0,0.005672636401499374,1.1029478458049886,0.27393403057119864,0.08270676691729321,0.09333881578947362,0.1966236345580933
+frozenset({'Cacik'}),frozenset({'Merci̇mek Çorbası'}),0.09183673469387756,0.11632653061224489,0.014285714285714285,0.15555555555555553,1.337231968810916,1.0,0.003602665556018325,1.0464554242749733,0.2776886035313001,0.0736842105263158,0.044393122915062845,0.1391812865497076
+frozenset({'Tavuk Suyu Çorbası'}),frozenset({'Pi̇ri̇nç Pi̇lavi'}),0.07959183673469387,0.2530612244897959,0.026530612244897958,0.3333333333333333,1.3172043010752688,1.0,0.006389004581424409,1.120408163265306,0.26164079822616415,0.08666666666666666,0.10746812386156647,0.21908602150537634
+frozenset({'Merci̇mek Çorbası'}),frozenset({'Pi̇ri̇nç Pi̇lavi'}),0.11632653061224489,0.2530612244897959,0.036734693877551024,0.31578947368421056,1.247877758913413,1.0,0.007296959600166606,1.0916797488226062,0.22478829869130124,0.11042944785276075,0.08398044291055515,0.23047538200339562
+frozenset({'Ezogeli̇n Çorbasi'}),frozenset({'Pi̇ri̇nç Pi̇lavi'}),0.07755102040816327,0.2530612244897959,0.024489795918367346,0.3157894736842105,1.2478777589134127,1.0,0.004864639733444399,1.091679748822606,0.21533923303834815,0.08000000000000002,0.08398044291055506,0.20628183361629882
+frozenset({'Soslu Makarna'}),frozenset({'Ayran'}),0.04693877551020408,0.2163265306122449,0.012244897959183673,0.2608695652173913,1.205906480721903,1.0,0.002090795501874217,1.0602641056422568,0.17915774446823682,0.048780487804878044,0.056838768115942004,0.15873666940114847
+frozenset({'Ezogeli̇n Çorbası'}),frozenset({'Pi̇ri̇nç Pi̇lavi'}),0.11428571428571428,0.2530612244897959,0.03469387755102041,0.3035714285714286,1.1995967741935487,1.0,0.005772594752186593,1.0725274725274727,0.18785578747628098,0.10429447852760736,0.06762295081967219,0.2203341013824885
+frozenset({'Merci̇mek Çorbasi'}),frozenset({'Ayran'}),0.08979591836734693,0.2163265306122449,0.022448979591836733,0.25,1.1556603773584906,1.0,0.003023740108288212,1.0448979591836733,0.147982062780269,0.07913669064748201,0.042968749999999986,0.17688679245283018
+frozenset({'Domates Çorbası'}),frozenset({'Ayran'}),0.061224489795918366,0.2163265306122449,0.012244897959183673,0.19999999999999998,0.9245283018867924,1.0,-0.000999583506872138,0.9795918367346937,-0.08000000000000011,0.04615384615384615,-0.02083333333333337,0.12830188679245283
+frozenset({'Mevsi̇m Salata'}),frozenset({'Pi̇ri̇nç Pi̇lavi'}),0.09183673469387756,0.2530612244897959,0.014285714285714285,0.15555555555555553,0.6146953405017921,1.0,-0.008954602249062889,0.8845327604726102,-0.40835707502374163,0.04320987654320988,-0.13054037644201577,0.10600358422939067
